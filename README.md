@@ -55,6 +55,8 @@ https://blog.ermao.net/sub/v2ray/ermao.net
 
 [https://blog.ermao.net/posts/vpn](https://blog.ermao.net/posts/vpn)
 
+想横向比较月付、年付和不限时流量包，可以看 [Pyjichang 机场套餐对比](https://www.pyjichang.com/vpnrecs/)。
+
 ## 连通性分类
 
 每次自动采集后保留 `subscribe/` 下的完整订阅，
