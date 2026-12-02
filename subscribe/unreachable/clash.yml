@@ -38,31 +38,40 @@ dns:
   - https://1.1.1.1/dns-query
   - https://1.0.0.1/dns-query
 proxies:
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1622...
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  port: 443
-  server: 18.171.166.6
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇴[www.v2nodes.com] ss-NO-1220...
-  password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
-  port: 990
-  server: 185.213.23.63
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: Arma2ra
+  name: 🇩🇪[www.v2nodes.com] vless-DE-1...
+  network: grpc
+  port: 8450
+  server: 77.90.25.145
+  servername: arma2ra.ru
+  tls: true
+  type: vless
+  uuid: bc674dd1-a012-4e15-b0aa-08dc09999837
+- cipher: aes-256-gcm
+  name: 🇳🇱[www.v2nodes.com] ss-NL-1565...
+  password: iOaIXNsQXVIxwmkY
+  port: 8388
+  server: 140.82.56.38
   type: ss
 - cipher: aes-256-gcm
-  name: 🇷🇺[www.v2nodes.com] ss-RU-1624...
+  name: '🏳[www.v2nodes.com] ss- #13'
   password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
   port: 18443
   server: 194.87.69.12
   type: ss
 - cipher: aes-256-gcm
-  name: '🇸🇬 新加坡 | SGP #5'
+  name: 🇸🇬[www.v2nodes.com] ss-SG-1624...
   password: rpSIZJOtJgx0qEQa
   port: 8388
   server: 89.125.70.116
   type: ss
-  udp: true
+- name: 🇺🇸US_1|2.6MB/s
+  port: 7070
+  server: 20.83.154.79
+  skip-cert-verify: true
+  type: socks5
 - name: NN_speednode_0023
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 443
@@ -71,17 +80,14 @@ proxies:
   type: http
   udp: true
   username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: 🇳🇱 荷兰 | NLD 7
-  server: 13.141.36.43
+- name: 🇯🇵 日本 | JPN
+  server: jp3.78b6f218-a566-9905-b660-cd30c9ea0e03.48d6ae8e.the-best-airport.com
   port: 443
   type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  uuid: 8c77c9ba-92ee-4869-88b3-ab37a57631ac
   tls: true
   flow: xtls-rprx-vision
-  reality-opts:
-    public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
-    short-id: 92aee92130b46fe2
-  servername: 6bf329t.nl18.h1clayd.click
+  servername: baidu.com
   client-fingerprint: chrome
   network: tcp
   udp: true
@@ -91,21 +97,23 @@ proxy-groups:
   proxies:
   - ermao.net | ♻️ 自动选择
   - DIRECT
-  - 🇩🇪[www.v2nodes.com] ss-DE-1622...
-  - 🇳🇴[www.v2nodes.com] ss-NO-1220...
-  - 🇷🇺[www.v2nodes.com] ss-RU-1624...
-  - '🇸🇬 新加坡 | SGP #5'
+  - 🇩🇪[www.v2nodes.com] vless-DE-1...
+  - 🇳🇱[www.v2nodes.com] ss-NL-1565...
+  - '🏳[www.v2nodes.com] ss- #13'
+  - 🇸🇬[www.v2nodes.com] ss-SG-1624...
+  - 🇺🇸US_1|2.6MB/s
   - NN_speednode_0023
-  - 🇳🇱 荷兰 | NLD 7
+  - 🇯🇵 日本 | JPN
 - name: ermao.net | ♻️ 自动选择
   type: url-test
   proxies:
-  - 🇩🇪[www.v2nodes.com] ss-DE-1622...
-  - 🇳🇴[www.v2nodes.com] ss-NO-1220...
-  - 🇷🇺[www.v2nodes.com] ss-RU-1624...
-  - '🇸🇬 新加坡 | SGP #5'
+  - 🇩🇪[www.v2nodes.com] vless-DE-1...
+  - 🇳🇱[www.v2nodes.com] ss-NL-1565...
+  - '🏳[www.v2nodes.com] ss- #13'
+  - 🇸🇬[www.v2nodes.com] ss-SG-1624...
+  - 🇺🇸US_1|2.6MB/s
   - NN_speednode_0023
-  - 🇳🇱 荷兰 | NLD 7
+  - 🇯🇵 日本 | JPN
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -115,45 +123,49 @@ proxy-groups:
   - ermao.net | 🚀 节点选择
   - ermao.net | ♻️ 自动选择
   - 🎯 全球直连
-  - 🇩🇪[www.v2nodes.com] ss-DE-1622...
-  - 🇳🇴[www.v2nodes.com] ss-NO-1220...
-  - 🇷🇺[www.v2nodes.com] ss-RU-1624...
-  - '🇸🇬 新加坡 | SGP #5'
+  - 🇩🇪[www.v2nodes.com] vless-DE-1...
+  - 🇳🇱[www.v2nodes.com] ss-NL-1565...
+  - '🏳[www.v2nodes.com] ss- #13'
+  - 🇸🇬[www.v2nodes.com] ss-SG-1624...
+  - 🇺🇸US_1|2.6MB/s
   - NN_speednode_0023
-  - 🇳🇱 荷兰 | NLD 7
+  - 🇯🇵 日本 | JPN
 - name: 📲 电报信息
   type: select
   proxies:
   - ermao.net | 🚀 节点选择
   - 🎯 全球直连
-  - 🇩🇪[www.v2nodes.com] ss-DE-1622...
-  - 🇳🇴[www.v2nodes.com] ss-NO-1220...
-  - 🇷🇺[www.v2nodes.com] ss-RU-1624...
-  - '🇸🇬 新加坡 | SGP #5'
+  - 🇩🇪[www.v2nodes.com] vless-DE-1...
+  - 🇳🇱[www.v2nodes.com] ss-NL-1565...
+  - '🏳[www.v2nodes.com] ss- #13'
+  - 🇸🇬[www.v2nodes.com] ss-SG-1624...
+  - 🇺🇸US_1|2.6MB/s
   - NN_speednode_0023
-  - 🇳🇱 荷兰 | NLD 7
+  - 🇯🇵 日本 | JPN
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
   - 🎯 全球直连
   - ermao.net | 🚀 节点选择
-  - 🇩🇪[www.v2nodes.com] ss-DE-1622...
-  - 🇳🇴[www.v2nodes.com] ss-NO-1220...
-  - 🇷🇺[www.v2nodes.com] ss-RU-1624...
-  - '🇸🇬 新加坡 | SGP #5'
+  - 🇩🇪[www.v2nodes.com] vless-DE-1...
+  - 🇳🇱[www.v2nodes.com] ss-NL-1565...
+  - '🏳[www.v2nodes.com] ss- #13'
+  - 🇸🇬[www.v2nodes.com] ss-SG-1624...
+  - 🇺🇸US_1|2.6MB/s
   - NN_speednode_0023
-  - 🇳🇱 荷兰 | NLD 7
+  - 🇯🇵 日本 | JPN
 - name: 🍎 苹果服务
   type: select
   proxies:
   - ermao.net | 🚀 节点选择
   - 🎯 全球直连
-  - 🇩🇪[www.v2nodes.com] ss-DE-1622...
-  - 🇳🇴[www.v2nodes.com] ss-NO-1220...
-  - 🇷🇺[www.v2nodes.com] ss-RU-1624...
-  - '🇸🇬 新加坡 | SGP #5'
+  - 🇩🇪[www.v2nodes.com] vless-DE-1...
+  - 🇳🇱[www.v2nodes.com] ss-NL-1565...
+  - '🏳[www.v2nodes.com] ss- #13'
+  - 🇸🇬[www.v2nodes.com] ss-SG-1624...
+  - 🇺🇸US_1|2.6MB/s
   - NN_speednode_0023
-  - 🇳🇱 荷兰 | NLD 7
+  - 🇯🇵 日本 | JPN
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -176,12 +188,13 @@ proxy-groups:
   - ermao.net | 🚀 节点选择
   - 🎯 全球直连
   - ermao.net | ♻️ 自动选择
-  - 🇩🇪[www.v2nodes.com] ss-DE-1622...
-  - 🇳🇴[www.v2nodes.com] ss-NO-1220...
-  - 🇷🇺[www.v2nodes.com] ss-RU-1624...
-  - '🇸🇬 新加坡 | SGP #5'
+  - 🇩🇪[www.v2nodes.com] vless-DE-1...
+  - 🇳🇱[www.v2nodes.com] ss-NL-1565...
+  - '🏳[www.v2nodes.com] ss- #13'
+  - 🇸🇬[www.v2nodes.com] ss-SG-1624...
+  - 🇺🇸US_1|2.6MB/s
   - NN_speednode_0023
-  - 🇳🇱 荷兰 | NLD 7
+  - 🇯🇵 日本 | JPN
 rule-providers:
   LocalAreaNetwork:
     type: http
