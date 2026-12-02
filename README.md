@@ -37,6 +37,7 @@ https://blog.ermao.net/sub/v2ray/ermao.net
 - 📱 [Android](https://blog.ermao.net/article/eh8f4n86/)
 - 🖥 [Windows](https://blog.ermao.net/article/0gematwc/)
 - 🍎 [iOS](https://blog.ermao.net/article/z747kgjd/)
+- 💻 [macOS：Clash Verge Rev 下载与订阅配置](https://afqkit.com/tools/clash-verge-rev/)
 
 ## 常见问题（FAQ）
 
