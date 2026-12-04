@@ -62,6 +62,36 @@ proxies:
     headers:
       Host: free-server.techsonic.dev
     path: /free-server.techsonic.dev
+- cipher: aes-128-gcm
+  name: 🇬🇧[www.v2nodes.com] ss-GB-1451...
+  password: shadowsocks
+  port: 443
+  server: 158.173.24.73
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇮🇹[www.v2nodes.com] ss-IT-1623...
+  password: itzvpn@321
+  port: 8388
+  server: 57.131.27.21
+  type: ss
+- cipher: aes-128-gcm
+  name: 🇯🇵[www.v2nodes.com] ss-JP-5141...
+  password: shadowsocks
+  port: 443
+  server: 149.22.87.204
+  type: ss
+- cipher: aes-128-gcm
+  name: 🇯🇵[www.v2nodes.com] ss-JP-1291...
+  password: shadowsocks
+  port: 443
+  server: 149.22.87.240
+  type: ss
+- cipher: aes-128-gcm
+  name: 🇯🇵[www.v2nodes.com] ss-JP-9223...
+  password: shadowsocks
+  port: 443
+  server: 149.22.87.241
+  type: ss
 - client-fingerprint: edge
   encryption: none
   name: 🇸🇪SE_2|2.7MB/s
@@ -82,11 +112,6 @@ proxies:
   server: 128.199.113.85
   skip-cert-verify: true
   type: http
-- name: 🇳🇱NL_14|1.2MB/s
-  port: 1080
-  server: 5.255.103.55
-  skip-cert-verify: true
-  type: socks5
 - name: 🇸🇬SG_4|2.3MB/s
   port: 9090
   server: 152.42.170.187
@@ -139,6 +164,20 @@ proxies:
     path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
 - alterId: 0
   cipher: auto
+  http-opts:
+    method: GET
+    path:
+    - /
+  name: '🇺🇸 美国 | USA #11'
+  network: http
+  port: 44441
+  server: 192.220.47.85
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: de4e0335-2a3b-4006-d746-c939fa85fdc3
+- alterId: 0
+  cipher: auto
   name: '🇩🇪 德国 | DEU #7'
   network: tcp
   port: 36467
@@ -154,48 +193,6 @@ proxies:
   type: http
   udp: true
   username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: 🇰🇷 韩国 | KOR 2
-  server: 3.36.95.111
-  port: 443
-  type: vless
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
-    short-id: e04a526b0b09c765
-  servername: api.dev.chargerex-care.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇳🇱 荷兰 | NLD 9
-  server: 31b300t.nl18.h1clayd.click
-  port: 443
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: KL_OXi6x4KXO7T4xJGhA83SJtXyWXIbskbuGpIcefWY
-    short-id: 6a9539c48b9dbf87
-  servername: 31b300t.nl18.h1clayd.click
-  client-fingerprint: ios
-  network: tcp
-  udp: true
-- name: 🇳🇱 荷兰 | NLD 11
-  server: 6bf329t.nl22.h1clayd.shop
-  port: 443
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
-    short-id: 92aee92130b46fe2
-  servername: 6bf329t.nl22.h1clayd.shop
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
 proxy-groups:
 - name: ermao.net | 🚀 节点选择
   type: select
@@ -204,37 +201,41 @@ proxy-groups:
   - DIRECT
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #3'
   - 🇸🇬[www.v2nodes.com] vless-SG-1...
+  - 🇬🇧[www.v2nodes.com] ss-GB-1451...
+  - 🇮🇹[www.v2nodes.com] ss-IT-1623...
+  - 🇯🇵[www.v2nodes.com] ss-JP-5141...
+  - 🇯🇵[www.v2nodes.com] ss-JP-1291...
+  - 🇯🇵[www.v2nodes.com] ss-JP-9223...
   - 🇸🇪SE_2|2.7MB/s
   - 🇸🇬SG_3|3.3MB/s
-  - 🇳🇱NL_14|1.2MB/s
   - 🇸🇬SG_4|2.3MB/s
   - '🇩🇪 德国 | DEU #4'
   - 🇩🇪 德国 | DEU 7
   - '🇩🇪 德国 | DEU #8'
   - '🇭🇰 香港 | HKG #3'
+  - '🇺🇸 美国 | USA #11'
   - '🇩🇪 德国 | DEU #7'
   - NN_speednode_0023
-  - 🇰🇷 韩国 | KOR 2
-  - 🇳🇱 荷兰 | NLD 9
-  - 🇳🇱 荷兰 | NLD 11
 - name: ermao.net | ♻️ 自动选择
   type: url-test
   proxies:
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #3'
   - 🇸🇬[www.v2nodes.com] vless-SG-1...
+  - 🇬🇧[www.v2nodes.com] ss-GB-1451...
+  - 🇮🇹[www.v2nodes.com] ss-IT-1623...
+  - 🇯🇵[www.v2nodes.com] ss-JP-5141...
+  - 🇯🇵[www.v2nodes.com] ss-JP-1291...
+  - 🇯🇵[www.v2nodes.com] ss-JP-9223...
   - 🇸🇪SE_2|2.7MB/s
   - 🇸🇬SG_3|3.3MB/s
-  - 🇳🇱NL_14|1.2MB/s
   - 🇸🇬SG_4|2.3MB/s
   - '🇩🇪 德国 | DEU #4'
   - 🇩🇪 德国 | DEU 7
   - '🇩🇪 德国 | DEU #8'
   - '🇭🇰 香港 | HKG #3'
+  - '🇺🇸 美国 | USA #11'
   - '🇩🇪 德国 | DEU #7'
   - NN_speednode_0023
-  - 🇰🇷 韩国 | KOR 2
-  - 🇳🇱 荷兰 | NLD 9
-  - 🇳🇱 荷兰 | NLD 11
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -246,19 +247,21 @@ proxy-groups:
   - 🎯 全球直连
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #3'
   - 🇸🇬[www.v2nodes.com] vless-SG-1...
+  - 🇬🇧[www.v2nodes.com] ss-GB-1451...
+  - 🇮🇹[www.v2nodes.com] ss-IT-1623...
+  - 🇯🇵[www.v2nodes.com] ss-JP-5141...
+  - 🇯🇵[www.v2nodes.com] ss-JP-1291...
+  - 🇯🇵[www.v2nodes.com] ss-JP-9223...
   - 🇸🇪SE_2|2.7MB/s
   - 🇸🇬SG_3|3.3MB/s
-  - 🇳🇱NL_14|1.2MB/s
   - 🇸🇬SG_4|2.3MB/s
   - '🇩🇪 德国 | DEU #4'
   - 🇩🇪 德国 | DEU 7
   - '🇩🇪 德国 | DEU #8'
   - '🇭🇰 香港 | HKG #3'
+  - '🇺🇸 美国 | USA #11'
   - '🇩🇪 德国 | DEU #7'
   - NN_speednode_0023
-  - 🇰🇷 韩国 | KOR 2
-  - 🇳🇱 荷兰 | NLD 9
-  - 🇳🇱 荷兰 | NLD 11
 - name: 📲 电报信息
   type: select
   proxies:
@@ -266,19 +269,21 @@ proxy-groups:
   - 🎯 全球直连
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #3'
   - 🇸🇬[www.v2nodes.com] vless-SG-1...
+  - 🇬🇧[www.v2nodes.com] ss-GB-1451...
+  - 🇮🇹[www.v2nodes.com] ss-IT-1623...
+  - 🇯🇵[www.v2nodes.com] ss-JP-5141...
+  - 🇯🇵[www.v2nodes.com] ss-JP-1291...
+  - 🇯🇵[www.v2nodes.com] ss-JP-9223...
   - 🇸🇪SE_2|2.7MB/s
   - 🇸🇬SG_3|3.3MB/s
-  - 🇳🇱NL_14|1.2MB/s
   - 🇸🇬SG_4|2.3MB/s
   - '🇩🇪 德国 | DEU #4'
   - 🇩🇪 德国 | DEU 7
   - '🇩🇪 德国 | DEU #8'
   - '🇭🇰 香港 | HKG #3'
+  - '🇺🇸 美国 | USA #11'
   - '🇩🇪 德国 | DEU #7'
   - NN_speednode_0023
-  - 🇰🇷 韩国 | KOR 2
-  - 🇳🇱 荷兰 | NLD 9
-  - 🇳🇱 荷兰 | NLD 11
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
@@ -286,19 +291,21 @@ proxy-groups:
   - ermao.net | 🚀 节点选择
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #3'
   - 🇸🇬[www.v2nodes.com] vless-SG-1...
+  - 🇬🇧[www.v2nodes.com] ss-GB-1451...
+  - 🇮🇹[www.v2nodes.com] ss-IT-1623...
+  - 🇯🇵[www.v2nodes.com] ss-JP-5141...
+  - 🇯🇵[www.v2nodes.com] ss-JP-1291...
+  - 🇯🇵[www.v2nodes.com] ss-JP-9223...
   - 🇸🇪SE_2|2.7MB/s
   - 🇸🇬SG_3|3.3MB/s
-  - 🇳🇱NL_14|1.2MB/s
   - 🇸🇬SG_4|2.3MB/s
   - '🇩🇪 德国 | DEU #4'
   - 🇩🇪 德国 | DEU 7
   - '🇩🇪 德国 | DEU #8'
   - '🇭🇰 香港 | HKG #3'
+  - '🇺🇸 美国 | USA #11'
   - '🇩🇪 德国 | DEU #7'
   - NN_speednode_0023
-  - 🇰🇷 韩国 | KOR 2
-  - 🇳🇱 荷兰 | NLD 9
-  - 🇳🇱 荷兰 | NLD 11
 - name: 🍎 苹果服务
   type: select
   proxies:
@@ -306,19 +313,21 @@ proxy-groups:
   - 🎯 全球直连
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #3'
   - 🇸🇬[www.v2nodes.com] vless-SG-1...
+  - 🇬🇧[www.v2nodes.com] ss-GB-1451...
+  - 🇮🇹[www.v2nodes.com] ss-IT-1623...
+  - 🇯🇵[www.v2nodes.com] ss-JP-5141...
+  - 🇯🇵[www.v2nodes.com] ss-JP-1291...
+  - 🇯🇵[www.v2nodes.com] ss-JP-9223...
   - 🇸🇪SE_2|2.7MB/s
   - 🇸🇬SG_3|3.3MB/s
-  - 🇳🇱NL_14|1.2MB/s
   - 🇸🇬SG_4|2.3MB/s
   - '🇩🇪 德国 | DEU #4'
   - 🇩🇪 德国 | DEU 7
   - '🇩🇪 德国 | DEU #8'
   - '🇭🇰 香港 | HKG #3'
+  - '🇺🇸 美国 | USA #11'
   - '🇩🇪 德国 | DEU #7'
   - NN_speednode_0023
-  - 🇰🇷 韩国 | KOR 2
-  - 🇳🇱 荷兰 | NLD 9
-  - 🇳🇱 荷兰 | NLD 11
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -343,19 +352,21 @@ proxy-groups:
   - ermao.net | ♻️ 自动选择
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #3'
   - 🇸🇬[www.v2nodes.com] vless-SG-1...
+  - 🇬🇧[www.v2nodes.com] ss-GB-1451...
+  - 🇮🇹[www.v2nodes.com] ss-IT-1623...
+  - 🇯🇵[www.v2nodes.com] ss-JP-5141...
+  - 🇯🇵[www.v2nodes.com] ss-JP-1291...
+  - 🇯🇵[www.v2nodes.com] ss-JP-9223...
   - 🇸🇪SE_2|2.7MB/s
   - 🇸🇬SG_3|3.3MB/s
-  - 🇳🇱NL_14|1.2MB/s
   - 🇸🇬SG_4|2.3MB/s
   - '🇩🇪 德国 | DEU #4'
   - 🇩🇪 德国 | DEU 7
   - '🇩🇪 德国 | DEU #8'
   - '🇭🇰 香港 | HKG #3'
+  - '🇺🇸 美国 | USA #11'
   - '🇩🇪 德国 | DEU #7'
   - NN_speednode_0023
-  - 🇰🇷 韩国 | KOR 2
-  - 🇳🇱 荷兰 | NLD 9
-  - 🇳🇱 荷兰 | NLD 11
 rule-providers:
   LocalAreaNetwork:
     type: http

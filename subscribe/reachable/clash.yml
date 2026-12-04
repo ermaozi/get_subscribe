@@ -954,12 +954,6 @@ proxies:
   port: 19999
   server: 185.176.206.9
   type: ss
-- cipher: aes-128-gcm
-  name: 🇬🇧[www.v2nodes.com] ss-GB-1451...
-  password: shadowsocks
-  port: 443
-  server: 158.173.24.73
-  type: ss
 - cipher: aes-256-gcm
   name: 🇬🇧[www.v2nodes.com] ss-GB-1247...
   password: RexnBgU7EV5ADxG
@@ -977,12 +971,6 @@ proxies:
   password: shadowsocks
   port: 443
   server: 141.98.101.178
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇮🇹[www.v2nodes.com] ss-IT-1623...
-  password: itzvpn@321
-  port: 8388
-  server: 57.131.27.21
   type: ss
 - cipher: aes-256-gcm
   name: 🇮🇹IT_9|2.5MB/s
@@ -1057,24 +1045,6 @@ proxies:
   password: '123456'
   port: 5555
   server: 47.245.40.193
-  type: ss
-- cipher: aes-128-gcm
-  name: 🇯🇵[www.v2nodes.com] ss-JP-5141...
-  password: shadowsocks
-  port: 443
-  server: 149.22.87.204
-  type: ss
-- cipher: aes-128-gcm
-  name: 🇯🇵[www.v2nodes.com] ss-JP-1291...
-  password: shadowsocks
-  port: 443
-  server: 149.22.87.240
-  type: ss
-- cipher: aes-128-gcm
-  name: 🇯🇵[www.v2nodes.com] ss-JP-9223...
-  password: shadowsocks
-  port: 443
-  server: 149.22.87.241
   type: ss
 - cipher: aes-256-gcm
   name: '🏳[www.v2nodes.com] ss- #11'
@@ -1613,6 +1583,11 @@ proxies:
   skip-cert-verify: true
   type: socks5
   username: gebHTLF6
+- name: 🇳🇱NL_14|1.2MB/s
+  port: 1080
+  server: 5.255.103.55
+  skip-cert-verify: true
+  type: socks5
 - name: 🇬🇧GB_2|2.0MB/s
   port: 443
   server: 37.120.233.50
@@ -1892,20 +1867,6 @@ proxies:
     host: ooo.000-3.kdns.fr
     mode: auto
     path: /QXmGxE0L5EiNTZSLayF79ecS
-- alterId: 0
-  cipher: auto
-  http-opts:
-    method: GET
-    path:
-    - /
-  name: '🇺🇸 美国 | USA #11'
-  network: http
-  port: 44441
-  server: 192.220.47.85
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: de4e0335-2a3b-4006-d746-c939fa85fdc3
 - alpn:
   - http/1.1
   client-fingerprint: android
@@ -2098,65 +2059,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇨🇳 CN_45
-  server: sclass-01.catcat321.com
-  port: 20114
-  type: trojan
-  password: 7ad79fc1-d708-45cb-8bfc-a3cbe1400957
-  sni: hk.catxstar.com
-  skip-cert-verify: true
-  udp: true
 - name: 🇩🇪 德国 | DEU
-  server: 47.254.143.169
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 | DEU 2
-  server: 8.211.50.195
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 | DEU 3
-  server: 204.11.2.50
-  port: 5349
-  type: vless
-  uuid: 193c06c0-152e-4653-974c-5b2bf02df754
-  tls: false
-  flow: xtls-rprx-vision
-  encryption: mlkem768x25519plus.native.0rtt.QBXTOl3w5URGfb6DWhXETu0dNSgZqYpJwNvP3QSJLVQ
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇩🇪 德国 | DEU 4
-  server: 204.11.2.50
-  port: 4423
-  type: vless
-  uuid: 193c06c0-152e-4653-974c-5b2bf02df754
-  tls: false
-  flow: xtls-rprx-vision
-  encryption: mlkem768x25519plus.native.0rtt.KlcoulekyxMmL2rjTgsD11-kuDIazvapIUX4Viaxi1E
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: duny.com
-  udp: true
-- name: 🇩🇪 德国 | DEU 5
-  server: 94.159.98.82
-  port: 2053
-  type: vless
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  tls: true
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇩🇪 德国 | DEU 6
   server: 107.150.93.52
   port: 443
   type: vless
@@ -2168,114 +2071,60 @@ proxies:
   xhttp-opts:
     path: /
   udp: true
-- name: ProxyPool | 🇩🇪 德国 | DEU 7
-  server: 13.141.36.22
+- name: 🇩🇪 德国 | DEU 2
+  server: 47.254.171.1
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇩🇪 德国 | DEU 3
+  server: 46.247.109.135
   port: 443
   type: vless
-  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
+  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
   tls: true
   reality-opts:
-    public-key: 22xmfHwHAOA-iwwNAu31Ok_hSsu_s4GQLXJknDo7WlQ
-    short-id: 057e3af4c6596d4b
-  servername: 6ff5f9t.fi7.h1clayd.click
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇩🇪 德国 | DEU 8
-  server: 6ff5f9t.fi7.h1clayd.click
-  port: 443
-  type: vless
-  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
-  tls: true
-  reality-opts:
-    public-key: 22xmfHwHAOA-iwwNAu31Ok_hSsu_s4GQLXJknDo7WlQ
-    short-id: 057e3af4c6596d4b
-  servername: 6ff5f9t.fi7.h1clayd.click
+    public-key: K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ
+  servername: graff.cosmograff.com
   client-fingerprint: firefox
   network: tcp
   udp: true
-- name: 🇪🇪 爱沙尼亚 | EST
-  server: 31.58.212.76
-  port: 8443
-  type: vless
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
-    short-id: 8c5d1aac44870976
-  servername: frames.larchstatic.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇪🇪 爱沙尼亚 | EST 2
-  server: ea3933t.fi1.h1clayd.click
+- name: 🇫🇷 法国 | FRA
+  server: 45.67.215.59
   port: 443
   type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  uuid: c00e621e-4292-4800-a9e4-a0e6c3e32534
   tls: true
-  reality-opts:
-    public-key: WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY
-    short-id: 8bb8b79f1b956c75
-  servername: ea3933t.fi1.h1clayd.click
-  client-fingerprint: firefox
-  network: tcp
+  alpn:
+  - h3
+  - h2
+  - http/1.1
+  servername: mama147.baklajann.ru
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: mama147.baklajann.ru
+    mode: auto
   udp: true
-- name: 🇪🇪 爱沙尼亚 | EST 3
-  server: 21fe89t.de19.h1clayd.click
+- name: 🇭🇰 香港 | HKG 21
+  server: continent-urw-caribbean-respective.trycloudflare.com
   port: 443
-  type: vless
-  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
-  tls: true
-  reality-opts:
-    public-key: h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do
-    short-id: e8ad90b7cad2ed75
-  servername: 21fe89t.de19.h1clayd.click
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇪🇸 西班牙 | ESP
-  server: 196.242.3.9
-  port: 443
-  type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: true
-  reality-opts:
-    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
-    short-id: 81aa48dc17a132ee
-  servername: c12d96t.es7.h1clayd.click
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇭🇰 香港 | HKG
-  server: 8.217.1.203
-  port: 8443
-  type: vless
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
-    short-id: 0bf55f64
-  servername: www.apple.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇭🇰 香港 | HKG 2
-  server: 47.244.120.197
-  port: 23026
   type: vmess
-  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
   alterId: 0
   cipher: auto
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: continent-urw-caribbean-respective.trycloudflare.com
   network: ws
   ws-opts:
-    path: /arki
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
     headers:
-      Host: 47.244.120.197
+      Host: continent-urw-caribbean-respective.trycloudflare.com
   udp: true
-- name: 🇭🇰 香港 | HKG 3
+- name: 🇭🇰 香港 | HKG 23
   server: 47.244.120.197
   port: 36703
   type: vmess
@@ -2288,23 +2137,7 @@ proxies:
   ws-opts:
     path: /arki
   udp: true
-- name: 🇭🇰 香港 | HKG 4
-  server: 47.86.90.31
-  port: 443
-  type: vmess
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
-  network: ws
-  ws-opts:
-    path: /ws-vmess
-    headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
-  udp: true
-- name: 🇭🇰 香港 | HKG 5
+- name: 🇭🇰 香港 | HKG 28
   server: sfu.gosthk.site
   port: 57180
   type: anytls
@@ -2312,72 +2145,35 @@ proxies:
   udp: true
   sni: sfu.gosthk.site
   skip-cert-verify: true
-- name: 🇭🇰 香港 | HKG 6
-  server: 5641sdds.df6h451rh.xin
-  port: 443
-  type: anytls
-  password: 0324fbc29561
-  sni: images.ctfassets.net
-  skip-cert-verify: true
-- name: 🇮🇹 意大利 | ITA 8
-  server: 202.50.253.81
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 | ITA 11
-  server: 217.60.57.76
-  port: 8443
-  type: vless
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: c41e35299956dfb4
-  servername: glyphs.larchstatic.com
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: 🇯🇵 日本 | JPN
-  server: qlql-b.catcat321.com
-  port: 20082
-  type: trojan
-  password: 086d7ac4-72c9-46e6-bd40-c925715ceb88
-  sni: hk.catxstar.com
-  skip-cert-verify: true
-  udp: true
-- name: 🇯🇵 日本 | JPN 2
-  server: im.frnhk.xyz
-  port: 443
-  type: anytls
-  password: 5d29cdae-ed6d-4db4-abc3-2e3eaa2e958a
-  udp: true
-  sni: im.frnhk.xyz
-  skip-cert-verify: true
 - name: 🇳🇱 荷兰 | NLD
-  server: 77.221.132.206
-  port: 24759
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: hCgbUnMaoAfSgvE8IKdnGu
+  server: 201.34.142.108
+  port: 443
+  type: vless
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  tls: true
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /assets/nlrelay01/
+    mode: auto
   udp: true
 - name: 🇳🇱 荷兰 | NLD 2
-  server: 138.16.185.27
+  server: assets.mediahubcorp.uk
   port: 443
   type: vless
-  uuid: Fluffy_VPN-31IiMnqX
+  uuid: 7a23916f-217d-4121-af44-b6f0f9ee31a6
   tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI
-  servername: ya.ru
+  alpn:
+  - h2
+  servername: assets.mediahubcorp.uk
   client-fingerprint: firefox
-  network: tcp
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: media.v2.ObjectService
   udp: true
 - name: 🇳🇱 荷兰 | NLD 3
-  server: 196.196.148.225
+  server: e6d5a0g.nl10.h1clayd.click
   port: 443
   type: vless
   uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
@@ -2393,58 +2189,6 @@ proxies:
     grpc-service-name: 2b7274e5a1b6
   udp: true
 - name: ProxyPool | 🇳🇱 荷兰 | NLD 4
-  server: 201.34.142.108
-  port: 443
-  type: vless
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  tls: true
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /assets/nlrelay01/
-    mode: auto
-  udp: true
-- name: 🇳🇱 荷兰 | NLD 5
-  server: 31.58.191.132
-  port: 41232
-  type: vless
-  uuid: d0edc9fb-caa0-55ec-9f73-6e96b27df785
-  tls: true
-  reality-opts:
-    public-key: NNT_0Ls62gRGBG3ohpNKiWpLxF6-EXKawMsDQe7mZgg
-    short-id: 9c0a9eaa94e8bb22
-  servername: sso.passport.yandex.ru
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇳🇱 荷兰 | NLD 6
-  server: 31.58.191.38
-  port: 443
-  type: vless
-  uuid: 4c9cb013-d0c5-575d-b0bd-c41aacd1445e
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: NltGYviwBgvbJ7O_6ZYQtP5wX7IZsFjMEweAvWy_eBI
-    short-id: f78ccf4fd0f2fbc8
-  servername: m.polar-tram.online
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: 🇳🇱 荷兰 | NLD 7
-  server: 72.56.38.83
-  port: 443
-  type: vless
-  uuid: 1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: ZzIetLcQtENjIXQ9XZqFo8p3J81p8Emj0wi51Uy07n8
-  servername: absolute-disaster.org
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇳🇱 荷兰 | NLD 8
   server: nl.alpheratzz.org
   port: 8443
   type: vless
@@ -2457,51 +2201,69 @@ proxies:
   client-fingerprint: firefox
   network: tcp
   udp: true
-- name: 🇳🇱 荷兰 | NLD 10
-  server: assets.mediahubcorp.uk
+- name: 🇷🇺 俄罗斯 | RUS
+  server: plato.ninonakano.info
   port: 443
   type: vless
-  uuid: 7a23916f-217d-4121-af44-b6f0f9ee31a6
+  uuid: 910cc7cb-4255-432b-80c3-873e610ac73c
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: bi6nc3_PcMa3ZxOkUH87JrRz8E7yiBJpv6Qnr46HCDY
+    short-id: 4098a82e9c343413
+  servername: plato.ninonakano.info
+  client-fingerprint: edge
+  network: tcp
+  udp: true
+- name: ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
+  server: a54ge.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 0324fbc29561
+  udp: true
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: 🇹🇼 🇨🇳 台湾 | TWN 4
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 0324fbc29561
+  udp: true
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+- name: 🇺🇸 美国 | USA
+  server: zzz.66-02.kdns.fr
+  port: 443
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
   tls: true
   alpn:
   - h2
-  servername: assets.mediahubcorp.uk
-  client-fingerprint: firefox
+  - http/1.1
+  servername: zzz.66-02.kdns.fr
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-mode: gun
-    grpc-service-name: media.v2.ObjectService
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
   udp: true
-- name: 🇵🇱 波兰 | POL
-  server: 196.196.148.247
+- name: 🇺🇸 美国 | USA 2
+  server: 4.66-02.kdns.fr
   port: 443
   type: vless
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
   tls: true
-  reality-opts:
-    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
-    short-id: 3fa7061ba75a8305
-  servername: 6bab49t.pl4.h1clayd.click
-  client-fingerprint: firefox
-  network: tcp
+  alpn:
+  - h2
+  - http/1.1
+  servername: 4.66-02.kdns.fr
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
   udp: true
-- name: 🇸🇬 新加坡 | SGP
-  server: 173.234.15.84
-  port: 48994
-  type: trojan
-  password: Z5lvhmLqSc
-  sni: m.microsoft.com
-  skip-cert-verify: true
-  udp: true
-- name: 🇸🇬 新加坡 | SGP 2
-  server: matrix.phonicsindia.mobi
-  port: 48994
-  type: trojan
-  password: Z5lvhmLqSc
-  sni: m.microsoft.com
-  skip-cert-verify: true
-  udp: true
-- name: 🇹🇷 土耳其 | TUR
+- name: 🇺🇸 美国 | USA 3
   server: 153.56.230.6
   port: 443
   type: vless
@@ -2517,100 +2279,134 @@ proxies:
     grpc-mode: gun
     grpc-service-name: 99f2107b03f8
   udp: true
-- name: 🇺🇸 美国 | USA
-  server: 172.64.155.209
-  port: 8443
-  type: vless
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
-  tls: true
-  servername: sinavm2.soft10.ir
-  client-fingerprint: edge
-  network: xhttp
-  xhttp-opts:
-    path: /
-    mode: auto
-    x-padding-bytes: 100-1000
-  udp: true
-- name: 🇺🇸 美国 | USA 2
-  server: 192.255.149.219
-  port: 443
-  type: vless
-  uuid: 9346a2f7-193d-4a9f-a64a-2386f530068e
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk
-    short-id: 96c3071ad2ae0e73
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇺🇸 美国 | USA 3
-  server: 196.196.149.34
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: LsaTohbE6CqCH9UbYKwIybVXG3E5Wgz_X9czqas2LAI
-    short-id: 9acff4d98e2fbcc6
-  servername: 35295cx.us8.h1clayd.click
-  client-fingerprint: qq
-  network: xhttp
-  xhttp-opts:
-    path: /1812842934d4
-    host: 35295cx.us8.h1clayd.click
-    mode: auto
-  udp: true
 - name: 🇺🇸 美国 | USA 4
-  server: 83.141.73.90
+  server: qq.66-02.kdns.fr
   port: 443
   type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
   tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
-    short-id: 449f801b009f33f4
-  servername: e293c7t.us6.h1clayd.click
-  client-fingerprint: firefox
-  network: tcp
+  alpn:
+  - h2
+  - http/1.1
+  servername: qq.66-02.kdns.fr
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
   udp: true
 - name: ProxyPool | 🇺🇸 美国 | USA 5
-  server: 172.245.106.236
-  port: 23567
-  type: vmess
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /x
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
+  server: aaaaaaa.66-02.kdns.fr
+  port: 443
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  servername: aaaaaaa.66-02.kdns.fr
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
   udp: true
 - name: 🇺🇸 美国 | USA 6
-  server: 172.245.106.236
-  port: 52080
-  type: vmess
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /x
+  server: zzzzzzzz.66-02.kdns.fr
+  port: 443
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  servername: zzzzzzzz.66-02.kdns.fr
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  udp: true
+- name: 🇺🇸 美国 | USA 7
+  server: z.66-02.kdns.fr
+  port: 443
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  servername: z.66-02.kdns.fr
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  udp: true
+- name: 🇺🇸 美国 | USA 8
+  server: 3.66-02.kdns.fr
+  port: 443
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  tls: true
+  alpn:
+  - http/1.1
+  servername: 3.66-02.kdns.fr
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /75ORQgNr6jZIslIsSj
     headers:
-      Host:
-      - down-cdn.dingtalk.com
+      Host: 3.66-02.kdns.fr
+    v2ray-http-upgrade: true
+  udp: true
+- name: 🇺🇸 美国 | USA 9
+  server: 0.66-02.kdns.fr
+  port: 443
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  servername: 0.66-02.kdns.fr
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  udp: true
+- name: 🇺🇸 美国 | USA 10
+  server: q.66-02.kdns.fr
+  port: 443
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  servername: q.66-02.kdns.fr
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  udp: true
+- name: 🇺🇸 美国 | USA 11
+  server: a.66-02.kdns.fr
+  port: 443
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  servername: a.66-02.kdns.fr
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
   udp: true
 proxy-groups:
 - name: ermao.net | 🚀 节点选择
@@ -2714,11 +2510,9 @@ proxy-groups:
   - 🇬🇧[www.v2nodes.com] ss-GB-1615...
   - '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
   - '🏳[www.v2nodes.com] ss- #6'
-  - 🇬🇧[www.v2nodes.com] ss-GB-1451...
   - 🇬🇧[www.v2nodes.com] ss-GB-1247...
   - 🇬🇧[www.v2nodes.com] ss-GB-9184...
   - '🏳[www.v2nodes.com] ss- #7'
-  - 🇮🇹[www.v2nodes.com] ss-IT-1623...
   - 🇮🇹IT_9|2.5MB/s
   - 🇮🇹IT_4|2.8MB/s
   - '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
@@ -2730,9 +2524,6 @@ proxy-groups:
   - 🇮🇹IT_6|3.7MB/s
   - 🇮🇹[www.v2nodes.com] ss-IT-1597...
   - 🇯🇵[www.v2nodes.com] ss-JP-1624...
-  - 🇯🇵[www.v2nodes.com] ss-JP-5141...
-  - 🇯🇵[www.v2nodes.com] ss-JP-1291...
-  - 🇯🇵[www.v2nodes.com] ss-JP-9223...
   - '🏳[www.v2nodes.com] ss- #11'
   - 🇳🇱[www.v2nodes.com] ss-NL-1618...
   - 🇳🇱[www.v2nodes.com] ss-NL-1614...
@@ -2803,6 +2594,7 @@ proxy-groups:
   - 🇷🇴RO_3|2.9MB/s
   - '🇩🇪 德国 | DEU #10'
   - 🇮🇩ID_2|1.3MB/s
+  - 🇳🇱NL_14|1.2MB/s
   - 🇬🇧GB_2|2.0MB/s
   - 🇺🇸US_11|2.0MB/s
   - 🇪🇪EE_4|2.6MB/s
@@ -2828,7 +2620,6 @@ proxy-groups:
   - '🇺🇸 美国 | USA #8'
   - '🇺🇸 美国 | USA #9'
   - '🇺🇸 美国 | USA #10'
-  - '🇺🇸 美国 | USA #11'
   - '🇺🇸 美国 | USA #12'
   - '🇺🇸 美国 | USA #13'
   - '🇺🇸 美国 | USA #14'
@@ -2847,48 +2638,31 @@ proxy-groups:
   - NL_speednode_0020
   - NL_speednode_0022
   - RO_speednode_0024
-  - 🇨🇳 CN_45
   - 🇩🇪 德国 | DEU
   - 🇩🇪 德国 | DEU 2
   - 🇩🇪 德国 | DEU 3
-  - 🇩🇪 德国 | DEU 4
-  - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 6
-  - ProxyPool | 🇩🇪 德国 | DEU 7
-  - 🇩🇪 德国 | DEU 8
-  - 🇪🇪 爱沙尼亚 | EST
-  - 🇪🇪 爱沙尼亚 | EST 2
-  - 🇪🇪 爱沙尼亚 | EST 3
-  - 🇪🇸 西班牙 | ESP
-  - 🇭🇰 香港 | HKG
-  - 🇭🇰 香港 | HKG 2
-  - 🇭🇰 香港 | HKG 3
-  - 🇭🇰 香港 | HKG 4
-  - 🇭🇰 香港 | HKG 5
-  - 🇭🇰 香港 | HKG 6
-  - 🇮🇹 意大利 | ITA 8
-  - 🇮🇹 意大利 | ITA 11
-  - 🇯🇵 日本 | JPN
-  - 🇯🇵 日本 | JPN 2
+  - 🇫🇷 法国 | FRA
+  - 🇭🇰 香港 | HKG 21
+  - 🇭🇰 香港 | HKG 23
+  - 🇭🇰 香港 | HKG 28
   - 🇳🇱 荷兰 | NLD
   - 🇳🇱 荷兰 | NLD 2
   - 🇳🇱 荷兰 | NLD 3
   - ProxyPool | 🇳🇱 荷兰 | NLD 4
-  - 🇳🇱 荷兰 | NLD 5
-  - 🇳🇱 荷兰 | NLD 6
-  - 🇳🇱 荷兰 | NLD 7
-  - 🇳🇱 荷兰 | NLD 8
-  - 🇳🇱 荷兰 | NLD 10
-  - 🇵🇱 波兰 | POL
-  - 🇸🇬 新加坡 | SGP
-  - 🇸🇬 新加坡 | SGP 2
-  - 🇹🇷 土耳其 | TUR
+  - 🇷🇺 俄罗斯 | RUS
+  - ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
+  - 🇹🇼 🇨🇳 台湾 | TWN 4
   - 🇺🇸 美国 | USA
   - 🇺🇸 美国 | USA 2
   - 🇺🇸 美国 | USA 3
   - 🇺🇸 美国 | USA 4
   - ProxyPool | 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA 6
+  - 🇺🇸 美国 | USA 7
+  - 🇺🇸 美国 | USA 8
+  - 🇺🇸 美国 | USA 9
+  - 🇺🇸 美国 | USA 10
+  - 🇺🇸 美国 | USA 11
 - name: ermao.net | ♻️ 自动选择
   type: url-test
   proxies:
@@ -2988,11 +2762,9 @@ proxy-groups:
   - 🇬🇧[www.v2nodes.com] ss-GB-1615...
   - '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
   - '🏳[www.v2nodes.com] ss- #6'
-  - 🇬🇧[www.v2nodes.com] ss-GB-1451...
   - 🇬🇧[www.v2nodes.com] ss-GB-1247...
   - 🇬🇧[www.v2nodes.com] ss-GB-9184...
   - '🏳[www.v2nodes.com] ss- #7'
-  - 🇮🇹[www.v2nodes.com] ss-IT-1623...
   - 🇮🇹IT_9|2.5MB/s
   - 🇮🇹IT_4|2.8MB/s
   - '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
@@ -3004,9 +2776,6 @@ proxy-groups:
   - 🇮🇹IT_6|3.7MB/s
   - 🇮🇹[www.v2nodes.com] ss-IT-1597...
   - 🇯🇵[www.v2nodes.com] ss-JP-1624...
-  - 🇯🇵[www.v2nodes.com] ss-JP-5141...
-  - 🇯🇵[www.v2nodes.com] ss-JP-1291...
-  - 🇯🇵[www.v2nodes.com] ss-JP-9223...
   - '🏳[www.v2nodes.com] ss- #11'
   - 🇳🇱[www.v2nodes.com] ss-NL-1618...
   - 🇳🇱[www.v2nodes.com] ss-NL-1614...
@@ -3077,6 +2846,7 @@ proxy-groups:
   - 🇷🇴RO_3|2.9MB/s
   - '🇩🇪 德国 | DEU #10'
   - 🇮🇩ID_2|1.3MB/s
+  - 🇳🇱NL_14|1.2MB/s
   - 🇬🇧GB_2|2.0MB/s
   - 🇺🇸US_11|2.0MB/s
   - 🇪🇪EE_4|2.6MB/s
@@ -3102,7 +2872,6 @@ proxy-groups:
   - '🇺🇸 美国 | USA #8'
   - '🇺🇸 美国 | USA #9'
   - '🇺🇸 美国 | USA #10'
-  - '🇺🇸 美国 | USA #11'
   - '🇺🇸 美国 | USA #12'
   - '🇺🇸 美国 | USA #13'
   - '🇺🇸 美国 | USA #14'
@@ -3121,48 +2890,31 @@ proxy-groups:
   - NL_speednode_0020
   - NL_speednode_0022
   - RO_speednode_0024
-  - 🇨🇳 CN_45
   - 🇩🇪 德国 | DEU
   - 🇩🇪 德国 | DEU 2
   - 🇩🇪 德国 | DEU 3
-  - 🇩🇪 德国 | DEU 4
-  - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 6
-  - ProxyPool | 🇩🇪 德国 | DEU 7
-  - 🇩🇪 德国 | DEU 8
-  - 🇪🇪 爱沙尼亚 | EST
-  - 🇪🇪 爱沙尼亚 | EST 2
-  - 🇪🇪 爱沙尼亚 | EST 3
-  - 🇪🇸 西班牙 | ESP
-  - 🇭🇰 香港 | HKG
-  - 🇭🇰 香港 | HKG 2
-  - 🇭🇰 香港 | HKG 3
-  - 🇭🇰 香港 | HKG 4
-  - 🇭🇰 香港 | HKG 5
-  - 🇭🇰 香港 | HKG 6
-  - 🇮🇹 意大利 | ITA 8
-  - 🇮🇹 意大利 | ITA 11
-  - 🇯🇵 日本 | JPN
-  - 🇯🇵 日本 | JPN 2
+  - 🇫🇷 法国 | FRA
+  - 🇭🇰 香港 | HKG 21
+  - 🇭🇰 香港 | HKG 23
+  - 🇭🇰 香港 | HKG 28
   - 🇳🇱 荷兰 | NLD
   - 🇳🇱 荷兰 | NLD 2
   - 🇳🇱 荷兰 | NLD 3
   - ProxyPool | 🇳🇱 荷兰 | NLD 4
-  - 🇳🇱 荷兰 | NLD 5
-  - 🇳🇱 荷兰 | NLD 6
-  - 🇳🇱 荷兰 | NLD 7
-  - 🇳🇱 荷兰 | NLD 8
-  - 🇳🇱 荷兰 | NLD 10
-  - 🇵🇱 波兰 | POL
-  - 🇸🇬 新加坡 | SGP
-  - 🇸🇬 新加坡 | SGP 2
-  - 🇹🇷 土耳其 | TUR
+  - 🇷🇺 俄罗斯 | RUS
+  - ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
+  - 🇹🇼 🇨🇳 台湾 | TWN 4
   - 🇺🇸 美国 | USA
   - 🇺🇸 美国 | USA 2
   - 🇺🇸 美国 | USA 3
   - 🇺🇸 美国 | USA 4
   - ProxyPool | 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA 6
+  - 🇺🇸 美国 | USA 7
+  - 🇺🇸 美国 | USA 8
+  - 🇺🇸 美国 | USA 9
+  - 🇺🇸 美国 | USA 10
+  - 🇺🇸 美国 | USA 11
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -3268,11 +3020,9 @@ proxy-groups:
   - 🇬🇧[www.v2nodes.com] ss-GB-1615...
   - '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
   - '🏳[www.v2nodes.com] ss- #6'
-  - 🇬🇧[www.v2nodes.com] ss-GB-1451...
   - 🇬🇧[www.v2nodes.com] ss-GB-1247...
   - 🇬🇧[www.v2nodes.com] ss-GB-9184...
   - '🏳[www.v2nodes.com] ss- #7'
-  - 🇮🇹[www.v2nodes.com] ss-IT-1623...
   - 🇮🇹IT_9|2.5MB/s
   - 🇮🇹IT_4|2.8MB/s
   - '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
@@ -3284,9 +3034,6 @@ proxy-groups:
   - 🇮🇹IT_6|3.7MB/s
   - 🇮🇹[www.v2nodes.com] ss-IT-1597...
   - 🇯🇵[www.v2nodes.com] ss-JP-1624...
-  - 🇯🇵[www.v2nodes.com] ss-JP-5141...
-  - 🇯🇵[www.v2nodes.com] ss-JP-1291...
-  - 🇯🇵[www.v2nodes.com] ss-JP-9223...
   - '🏳[www.v2nodes.com] ss- #11'
   - 🇳🇱[www.v2nodes.com] ss-NL-1618...
   - 🇳🇱[www.v2nodes.com] ss-NL-1614...
@@ -3357,6 +3104,7 @@ proxy-groups:
   - 🇷🇴RO_3|2.9MB/s
   - '🇩🇪 德国 | DEU #10'
   - 🇮🇩ID_2|1.3MB/s
+  - 🇳🇱NL_14|1.2MB/s
   - 🇬🇧GB_2|2.0MB/s
   - 🇺🇸US_11|2.0MB/s
   - 🇪🇪EE_4|2.6MB/s
@@ -3382,7 +3130,6 @@ proxy-groups:
   - '🇺🇸 美国 | USA #8'
   - '🇺🇸 美国 | USA #9'
   - '🇺🇸 美国 | USA #10'
-  - '🇺🇸 美国 | USA #11'
   - '🇺🇸 美国 | USA #12'
   - '🇺🇸 美国 | USA #13'
   - '🇺🇸 美国 | USA #14'
@@ -3401,48 +3148,31 @@ proxy-groups:
   - NL_speednode_0020
   - NL_speednode_0022
   - RO_speednode_0024
-  - 🇨🇳 CN_45
   - 🇩🇪 德国 | DEU
   - 🇩🇪 德国 | DEU 2
   - 🇩🇪 德国 | DEU 3
-  - 🇩🇪 德国 | DEU 4
-  - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 6
-  - ProxyPool | 🇩🇪 德国 | DEU 7
-  - 🇩🇪 德国 | DEU 8
-  - 🇪🇪 爱沙尼亚 | EST
-  - 🇪🇪 爱沙尼亚 | EST 2
-  - 🇪🇪 爱沙尼亚 | EST 3
-  - 🇪🇸 西班牙 | ESP
-  - 🇭🇰 香港 | HKG
-  - 🇭🇰 香港 | HKG 2
-  - 🇭🇰 香港 | HKG 3
-  - 🇭🇰 香港 | HKG 4
-  - 🇭🇰 香港 | HKG 5
-  - 🇭🇰 香港 | HKG 6
-  - 🇮🇹 意大利 | ITA 8
-  - 🇮🇹 意大利 | ITA 11
-  - 🇯🇵 日本 | JPN
-  - 🇯🇵 日本 | JPN 2
+  - 🇫🇷 法国 | FRA
+  - 🇭🇰 香港 | HKG 21
+  - 🇭🇰 香港 | HKG 23
+  - 🇭🇰 香港 | HKG 28
   - 🇳🇱 荷兰 | NLD
   - 🇳🇱 荷兰 | NLD 2
   - 🇳🇱 荷兰 | NLD 3
   - ProxyPool | 🇳🇱 荷兰 | NLD 4
-  - 🇳🇱 荷兰 | NLD 5
-  - 🇳🇱 荷兰 | NLD 6
-  - 🇳🇱 荷兰 | NLD 7
-  - 🇳🇱 荷兰 | NLD 8
-  - 🇳🇱 荷兰 | NLD 10
-  - 🇵🇱 波兰 | POL
-  - 🇸🇬 新加坡 | SGP
-  - 🇸🇬 新加坡 | SGP 2
-  - 🇹🇷 土耳其 | TUR
+  - 🇷🇺 俄罗斯 | RUS
+  - ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
+  - 🇹🇼 🇨🇳 台湾 | TWN 4
   - 🇺🇸 美国 | USA
   - 🇺🇸 美国 | USA 2
   - 🇺🇸 美国 | USA 3
   - 🇺🇸 美国 | USA 4
   - ProxyPool | 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA 6
+  - 🇺🇸 美国 | USA 7
+  - 🇺🇸 美国 | USA 8
+  - 🇺🇸 美国 | USA 9
+  - 🇺🇸 美国 | USA 10
+  - 🇺🇸 美国 | USA 11
 - name: 📲 电报信息
   type: select
   proxies:
@@ -3544,11 +3274,9 @@ proxy-groups:
   - 🇬🇧[www.v2nodes.com] ss-GB-1615...
   - '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
   - '🏳[www.v2nodes.com] ss- #6'
-  - 🇬🇧[www.v2nodes.com] ss-GB-1451...
   - 🇬🇧[www.v2nodes.com] ss-GB-1247...
   - 🇬🇧[www.v2nodes.com] ss-GB-9184...
   - '🏳[www.v2nodes.com] ss- #7'
-  - 🇮🇹[www.v2nodes.com] ss-IT-1623...
   - 🇮🇹IT_9|2.5MB/s
   - 🇮🇹IT_4|2.8MB/s
   - '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
@@ -3560,9 +3288,6 @@ proxy-groups:
   - 🇮🇹IT_6|3.7MB/s
   - 🇮🇹[www.v2nodes.com] ss-IT-1597...
   - 🇯🇵[www.v2nodes.com] ss-JP-1624...
-  - 🇯🇵[www.v2nodes.com] ss-JP-5141...
-  - 🇯🇵[www.v2nodes.com] ss-JP-1291...
-  - 🇯🇵[www.v2nodes.com] ss-JP-9223...
   - '🏳[www.v2nodes.com] ss- #11'
   - 🇳🇱[www.v2nodes.com] ss-NL-1618...
   - 🇳🇱[www.v2nodes.com] ss-NL-1614...
@@ -3633,6 +3358,7 @@ proxy-groups:
   - 🇷🇴RO_3|2.9MB/s
   - '🇩🇪 德国 | DEU #10'
   - 🇮🇩ID_2|1.3MB/s
+  - 🇳🇱NL_14|1.2MB/s
   - 🇬🇧GB_2|2.0MB/s
   - 🇺🇸US_11|2.0MB/s
   - 🇪🇪EE_4|2.6MB/s
@@ -3658,7 +3384,6 @@ proxy-groups:
   - '🇺🇸 美国 | USA #8'
   - '🇺🇸 美国 | USA #9'
   - '🇺🇸 美国 | USA #10'
-  - '🇺🇸 美国 | USA #11'
   - '🇺🇸 美国 | USA #12'
   - '🇺🇸 美国 | USA #13'
   - '🇺🇸 美国 | USA #14'
@@ -3677,48 +3402,31 @@ proxy-groups:
   - NL_speednode_0020
   - NL_speednode_0022
   - RO_speednode_0024
-  - 🇨🇳 CN_45
   - 🇩🇪 德国 | DEU
   - 🇩🇪 德国 | DEU 2
   - 🇩🇪 德国 | DEU 3
-  - 🇩🇪 德国 | DEU 4
-  - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 6
-  - ProxyPool | 🇩🇪 德国 | DEU 7
-  - 🇩🇪 德国 | DEU 8
-  - 🇪🇪 爱沙尼亚 | EST
-  - 🇪🇪 爱沙尼亚 | EST 2
-  - 🇪🇪 爱沙尼亚 | EST 3
-  - 🇪🇸 西班牙 | ESP
-  - 🇭🇰 香港 | HKG
-  - 🇭🇰 香港 | HKG 2
-  - 🇭🇰 香港 | HKG 3
-  - 🇭🇰 香港 | HKG 4
-  - 🇭🇰 香港 | HKG 5
-  - 🇭🇰 香港 | HKG 6
-  - 🇮🇹 意大利 | ITA 8
-  - 🇮🇹 意大利 | ITA 11
-  - 🇯🇵 日本 | JPN
-  - 🇯🇵 日本 | JPN 2
+  - 🇫🇷 法国 | FRA
+  - 🇭🇰 香港 | HKG 21
+  - 🇭🇰 香港 | HKG 23
+  - 🇭🇰 香港 | HKG 28
   - 🇳🇱 荷兰 | NLD
   - 🇳🇱 荷兰 | NLD 2
   - 🇳🇱 荷兰 | NLD 3
   - ProxyPool | 🇳🇱 荷兰 | NLD 4
-  - 🇳🇱 荷兰 | NLD 5
-  - 🇳🇱 荷兰 | NLD 6
-  - 🇳🇱 荷兰 | NLD 7
-  - 🇳🇱 荷兰 | NLD 8
-  - 🇳🇱 荷兰 | NLD 10
-  - 🇵🇱 波兰 | POL
-  - 🇸🇬 新加坡 | SGP
-  - 🇸🇬 新加坡 | SGP 2
-  - 🇹🇷 土耳其 | TUR
+  - 🇷🇺 俄罗斯 | RUS
+  - ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
+  - 🇹🇼 🇨🇳 台湾 | TWN 4
   - 🇺🇸 美国 | USA
   - 🇺🇸 美国 | USA 2
   - 🇺🇸 美国 | USA 3
   - 🇺🇸 美国 | USA 4
   - ProxyPool | 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA 6
+  - 🇺🇸 美国 | USA 7
+  - 🇺🇸 美国 | USA 8
+  - 🇺🇸 美国 | USA 9
+  - 🇺🇸 美国 | USA 10
+  - 🇺🇸 美国 | USA 11
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
@@ -3820,11 +3528,9 @@ proxy-groups:
   - 🇬🇧[www.v2nodes.com] ss-GB-1615...
   - '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
   - '🏳[www.v2nodes.com] ss- #6'
-  - 🇬🇧[www.v2nodes.com] ss-GB-1451...
   - 🇬🇧[www.v2nodes.com] ss-GB-1247...
   - 🇬🇧[www.v2nodes.com] ss-GB-9184...
   - '🏳[www.v2nodes.com] ss- #7'
-  - 🇮🇹[www.v2nodes.com] ss-IT-1623...
   - 🇮🇹IT_9|2.5MB/s
   - 🇮🇹IT_4|2.8MB/s
   - '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
@@ -3836,9 +3542,6 @@ proxy-groups:
   - 🇮🇹IT_6|3.7MB/s
   - 🇮🇹[www.v2nodes.com] ss-IT-1597...
   - 🇯🇵[www.v2nodes.com] ss-JP-1624...
-  - 🇯🇵[www.v2nodes.com] ss-JP-5141...
-  - 🇯🇵[www.v2nodes.com] ss-JP-1291...
-  - 🇯🇵[www.v2nodes.com] ss-JP-9223...
   - '🏳[www.v2nodes.com] ss- #11'
   - 🇳🇱[www.v2nodes.com] ss-NL-1618...
   - 🇳🇱[www.v2nodes.com] ss-NL-1614...
@@ -3909,6 +3612,7 @@ proxy-groups:
   - 🇷🇴RO_3|2.9MB/s
   - '🇩🇪 德国 | DEU #10'
   - 🇮🇩ID_2|1.3MB/s
+  - 🇳🇱NL_14|1.2MB/s
   - 🇬🇧GB_2|2.0MB/s
   - 🇺🇸US_11|2.0MB/s
   - 🇪🇪EE_4|2.6MB/s
@@ -3934,7 +3638,6 @@ proxy-groups:
   - '🇺🇸 美国 | USA #8'
   - '🇺🇸 美国 | USA #9'
   - '🇺🇸 美国 | USA #10'
-  - '🇺🇸 美国 | USA #11'
   - '🇺🇸 美国 | USA #12'
   - '🇺🇸 美国 | USA #13'
   - '🇺🇸 美国 | USA #14'
@@ -3953,48 +3656,31 @@ proxy-groups:
   - NL_speednode_0020
   - NL_speednode_0022
   - RO_speednode_0024
-  - 🇨🇳 CN_45
   - 🇩🇪 德国 | DEU
   - 🇩🇪 德国 | DEU 2
   - 🇩🇪 德国 | DEU 3
-  - 🇩🇪 德国 | DEU 4
-  - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 6
-  - ProxyPool | 🇩🇪 德国 | DEU 7
-  - 🇩🇪 德国 | DEU 8
-  - 🇪🇪 爱沙尼亚 | EST
-  - 🇪🇪 爱沙尼亚 | EST 2
-  - 🇪🇪 爱沙尼亚 | EST 3
-  - 🇪🇸 西班牙 | ESP
-  - 🇭🇰 香港 | HKG
-  - 🇭🇰 香港 | HKG 2
-  - 🇭🇰 香港 | HKG 3
-  - 🇭🇰 香港 | HKG 4
-  - 🇭🇰 香港 | HKG 5
-  - 🇭🇰 香港 | HKG 6
-  - 🇮🇹 意大利 | ITA 8
-  - 🇮🇹 意大利 | ITA 11
-  - 🇯🇵 日本 | JPN
-  - 🇯🇵 日本 | JPN 2
+  - 🇫🇷 法国 | FRA
+  - 🇭🇰 香港 | HKG 21
+  - 🇭🇰 香港 | HKG 23
+  - 🇭🇰 香港 | HKG 28
   - 🇳🇱 荷兰 | NLD
   - 🇳🇱 荷兰 | NLD 2
   - 🇳🇱 荷兰 | NLD 3
   - ProxyPool | 🇳🇱 荷兰 | NLD 4
-  - 🇳🇱 荷兰 | NLD 5
-  - 🇳🇱 荷兰 | NLD 6
-  - 🇳🇱 荷兰 | NLD 7
-  - 🇳🇱 荷兰 | NLD 8
-  - 🇳🇱 荷兰 | NLD 10
-  - 🇵🇱 波兰 | POL
-  - 🇸🇬 新加坡 | SGP
-  - 🇸🇬 新加坡 | SGP 2
-  - 🇹🇷 土耳其 | TUR
+  - 🇷🇺 俄罗斯 | RUS
+  - ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
+  - 🇹🇼 🇨🇳 台湾 | TWN 4
   - 🇺🇸 美国 | USA
   - 🇺🇸 美国 | USA 2
   - 🇺🇸 美国 | USA 3
   - 🇺🇸 美国 | USA 4
   - ProxyPool | 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA 6
+  - 🇺🇸 美国 | USA 7
+  - 🇺🇸 美国 | USA 8
+  - 🇺🇸 美国 | USA 9
+  - 🇺🇸 美国 | USA 10
+  - 🇺🇸 美国 | USA 11
 - name: 🍎 苹果服务
   type: select
   proxies:
@@ -4096,11 +3782,9 @@ proxy-groups:
   - 🇬🇧[www.v2nodes.com] ss-GB-1615...
   - '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
   - '🏳[www.v2nodes.com] ss- #6'
-  - 🇬🇧[www.v2nodes.com] ss-GB-1451...
   - 🇬🇧[www.v2nodes.com] ss-GB-1247...
   - 🇬🇧[www.v2nodes.com] ss-GB-9184...
   - '🏳[www.v2nodes.com] ss- #7'
-  - 🇮🇹[www.v2nodes.com] ss-IT-1623...
   - 🇮🇹IT_9|2.5MB/s
   - 🇮🇹IT_4|2.8MB/s
   - '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
@@ -4112,9 +3796,6 @@ proxy-groups:
   - 🇮🇹IT_6|3.7MB/s
   - 🇮🇹[www.v2nodes.com] ss-IT-1597...
   - 🇯🇵[www.v2nodes.com] ss-JP-1624...
-  - 🇯🇵[www.v2nodes.com] ss-JP-5141...
-  - 🇯🇵[www.v2nodes.com] ss-JP-1291...
-  - 🇯🇵[www.v2nodes.com] ss-JP-9223...
   - '🏳[www.v2nodes.com] ss- #11'
   - 🇳🇱[www.v2nodes.com] ss-NL-1618...
   - 🇳🇱[www.v2nodes.com] ss-NL-1614...
@@ -4185,6 +3866,7 @@ proxy-groups:
   - 🇷🇴RO_3|2.9MB/s
   - '🇩🇪 德国 | DEU #10'
   - 🇮🇩ID_2|1.3MB/s
+  - 🇳🇱NL_14|1.2MB/s
   - 🇬🇧GB_2|2.0MB/s
   - 🇺🇸US_11|2.0MB/s
   - 🇪🇪EE_4|2.6MB/s
@@ -4210,7 +3892,6 @@ proxy-groups:
   - '🇺🇸 美国 | USA #8'
   - '🇺🇸 美国 | USA #9'
   - '🇺🇸 美国 | USA #10'
-  - '🇺🇸 美国 | USA #11'
   - '🇺🇸 美国 | USA #12'
   - '🇺🇸 美国 | USA #13'
   - '🇺🇸 美国 | USA #14'
@@ -4229,48 +3910,31 @@ proxy-groups:
   - NL_speednode_0020
   - NL_speednode_0022
   - RO_speednode_0024
-  - 🇨🇳 CN_45
   - 🇩🇪 德国 | DEU
   - 🇩🇪 德国 | DEU 2
   - 🇩🇪 德国 | DEU 3
-  - 🇩🇪 德国 | DEU 4
-  - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 6
-  - ProxyPool | 🇩🇪 德国 | DEU 7
-  - 🇩🇪 德国 | DEU 8
-  - 🇪🇪 爱沙尼亚 | EST
-  - 🇪🇪 爱沙尼亚 | EST 2
-  - 🇪🇪 爱沙尼亚 | EST 3
-  - 🇪🇸 西班牙 | ESP
-  - 🇭🇰 香港 | HKG
-  - 🇭🇰 香港 | HKG 2
-  - 🇭🇰 香港 | HKG 3
-  - 🇭🇰 香港 | HKG 4
-  - 🇭🇰 香港 | HKG 5
-  - 🇭🇰 香港 | HKG 6
-  - 🇮🇹 意大利 | ITA 8
-  - 🇮🇹 意大利 | ITA 11
-  - 🇯🇵 日本 | JPN
-  - 🇯🇵 日本 | JPN 2
+  - 🇫🇷 法国 | FRA
+  - 🇭🇰 香港 | HKG 21
+  - 🇭🇰 香港 | HKG 23
+  - 🇭🇰 香港 | HKG 28
   - 🇳🇱 荷兰 | NLD
   - 🇳🇱 荷兰 | NLD 2
   - 🇳🇱 荷兰 | NLD 3
   - ProxyPool | 🇳🇱 荷兰 | NLD 4
-  - 🇳🇱 荷兰 | NLD 5
-  - 🇳🇱 荷兰 | NLD 6
-  - 🇳🇱 荷兰 | NLD 7
-  - 🇳🇱 荷兰 | NLD 8
-  - 🇳🇱 荷兰 | NLD 10
-  - 🇵🇱 波兰 | POL
-  - 🇸🇬 新加坡 | SGP
-  - 🇸🇬 新加坡 | SGP 2
-  - 🇹🇷 土耳其 | TUR
+  - 🇷🇺 俄罗斯 | RUS
+  - ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
+  - 🇹🇼 🇨🇳 台湾 | TWN 4
   - 🇺🇸 美国 | USA
   - 🇺🇸 美国 | USA 2
   - 🇺🇸 美国 | USA 3
   - 🇺🇸 美国 | USA 4
   - ProxyPool | 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA 6
+  - 🇺🇸 美国 | USA 7
+  - 🇺🇸 美国 | USA 8
+  - 🇺🇸 美国 | USA 9
+  - 🇺🇸 美国 | USA 10
+  - 🇺🇸 美国 | USA 11
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -4389,11 +4053,9 @@ proxy-groups:
   - 🇬🇧[www.v2nodes.com] ss-GB-1615...
   - '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
   - '🏳[www.v2nodes.com] ss- #6'
-  - 🇬🇧[www.v2nodes.com] ss-GB-1451...
   - 🇬🇧[www.v2nodes.com] ss-GB-1247...
   - 🇬🇧[www.v2nodes.com] ss-GB-9184...
   - '🏳[www.v2nodes.com] ss- #7'
-  - 🇮🇹[www.v2nodes.com] ss-IT-1623...
   - 🇮🇹IT_9|2.5MB/s
   - 🇮🇹IT_4|2.8MB/s
   - '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
@@ -4405,9 +4067,6 @@ proxy-groups:
   - 🇮🇹IT_6|3.7MB/s
   - 🇮🇹[www.v2nodes.com] ss-IT-1597...
   - 🇯🇵[www.v2nodes.com] ss-JP-1624...
-  - 🇯🇵[www.v2nodes.com] ss-JP-5141...
-  - 🇯🇵[www.v2nodes.com] ss-JP-1291...
-  - 🇯🇵[www.v2nodes.com] ss-JP-9223...
   - '🏳[www.v2nodes.com] ss- #11'
   - 🇳🇱[www.v2nodes.com] ss-NL-1618...
   - 🇳🇱[www.v2nodes.com] ss-NL-1614...
@@ -4478,6 +4137,7 @@ proxy-groups:
   - 🇷🇴RO_3|2.9MB/s
   - '🇩🇪 德国 | DEU #10'
   - 🇮🇩ID_2|1.3MB/s
+  - 🇳🇱NL_14|1.2MB/s
   - 🇬🇧GB_2|2.0MB/s
   - 🇺🇸US_11|2.0MB/s
   - 🇪🇪EE_4|2.6MB/s
@@ -4503,7 +4163,6 @@ proxy-groups:
   - '🇺🇸 美国 | USA #8'
   - '🇺🇸 美国 | USA #9'
   - '🇺🇸 美国 | USA #10'
-  - '🇺🇸 美国 | USA #11'
   - '🇺🇸 美国 | USA #12'
   - '🇺🇸 美国 | USA #13'
   - '🇺🇸 美国 | USA #14'
@@ -4522,48 +4181,31 @@ proxy-groups:
   - NL_speednode_0020
   - NL_speednode_0022
   - RO_speednode_0024
-  - 🇨🇳 CN_45
   - 🇩🇪 德国 | DEU
   - 🇩🇪 德国 | DEU 2
   - 🇩🇪 德国 | DEU 3
-  - 🇩🇪 德国 | DEU 4
-  - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 6
-  - ProxyPool | 🇩🇪 德国 | DEU 7
-  - 🇩🇪 德国 | DEU 8
-  - 🇪🇪 爱沙尼亚 | EST
-  - 🇪🇪 爱沙尼亚 | EST 2
-  - 🇪🇪 爱沙尼亚 | EST 3
-  - 🇪🇸 西班牙 | ESP
-  - 🇭🇰 香港 | HKG
-  - 🇭🇰 香港 | HKG 2
-  - 🇭🇰 香港 | HKG 3
-  - 🇭🇰 香港 | HKG 4
-  - 🇭🇰 香港 | HKG 5
-  - 🇭🇰 香港 | HKG 6
-  - 🇮🇹 意大利 | ITA 8
-  - 🇮🇹 意大利 | ITA 11
-  - 🇯🇵 日本 | JPN
-  - 🇯🇵 日本 | JPN 2
+  - 🇫🇷 法国 | FRA
+  - 🇭🇰 香港 | HKG 21
+  - 🇭🇰 香港 | HKG 23
+  - 🇭🇰 香港 | HKG 28
   - 🇳🇱 荷兰 | NLD
   - 🇳🇱 荷兰 | NLD 2
   - 🇳🇱 荷兰 | NLD 3
   - ProxyPool | 🇳🇱 荷兰 | NLD 4
-  - 🇳🇱 荷兰 | NLD 5
-  - 🇳🇱 荷兰 | NLD 6
-  - 🇳🇱 荷兰 | NLD 7
-  - 🇳🇱 荷兰 | NLD 8
-  - 🇳🇱 荷兰 | NLD 10
-  - 🇵🇱 波兰 | POL
-  - 🇸🇬 新加坡 | SGP
-  - 🇸🇬 新加坡 | SGP 2
-  - 🇹🇷 土耳其 | TUR
+  - 🇷🇺 俄罗斯 | RUS
+  - ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
+  - 🇹🇼 🇨🇳 台湾 | TWN 4
   - 🇺🇸 美国 | USA
   - 🇺🇸 美国 | USA 2
   - 🇺🇸 美国 | USA 3
   - 🇺🇸 美国 | USA 4
   - ProxyPool | 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA 6
+  - 🇺🇸 美国 | USA 7
+  - 🇺🇸 美国 | USA 8
+  - 🇺🇸 美国 | USA 9
+  - 🇺🇸 美国 | USA 10
+  - 🇺🇸 美国 | USA 11
 rule-providers:
   LocalAreaNetwork:
     type: http
