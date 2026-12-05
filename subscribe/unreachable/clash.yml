@@ -38,26 +38,73 @@ dns:
   - https://1.1.1.1/dns-query
   - https://1.0.0.1/dns-query
 proxies:
-- cipher: aes-256-gcm
-  name: 🏳[www.v2nodes.com] ss-
-  password: pKEW8JPByTVTLtM
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: ios
+  grpc-opts:
+    grpc-service-name: rpc.v2.ObjectService
+  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #7'
+  network: grpc
   port: 443
-  server: 38.54.59.102
+  server: 188.225.44.208
+  servername: origin.dgmasterai.org
+  tls: true
+  type: vless
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+- cipher: aes-128-gcm
+  name: 🇯🇵[www.v2nodes.com] ss-JP-1624...
+  password: nz5ZH0UdJ3ETvoF48hSwtxbp
+  port: 443
+  server: a.xstupid.com
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '🇸🇬 新加坡 | SGP #2'
-  password: bf5129f1-31f5-4edf-a07a-27ec31b26c1d
-  port: 2096
-  server: 13.229.226.96
+  name: 🇷🇺[www.v2nodes.com] ss-RU-1163...
+  password: VVlAff77CnAU43Aoc5j15Y
+  port: 5112
+  server: 90.156.203.62
   type: ss
+- alterId: 0
+  cipher: auto
+  name: '🇭🇰 香港 | HKG #4'
+  network: ws
+  port: 23026
+  server: 47.244.120.197
+  skip-cert-verify: true
+  tls: false
+  type: vmess
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: '🇸🇬 新加坡 | SGP #3'
-  password: bf5129f1-31f5-4edf-a07a-27ec31b26c1d
-  port: 2096
-  server: 13.250.26.48
-  type: ss
+  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
+  ws-opts:
+    headers:
+      Host: 47.244.120.197
+    path: /arki
+- client-fingerprint: chrome
+  name: '🇳🇱 荷兰 | NLD #1'
+  network: xhttp
+  port: 443
+  server: 201.34.142.108
+  tls: true
+  type: vless
   udp: true
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  xhttp-opts:
+    mode: auto
+    path: /assets/nlrelay01/
+- client-fingerprint: firefox
+  name: '🇳🇱 荷兰 | NLD #6'
+  network: xhttp
+  port: 443
+  server: 81.17.154.38
+  servername: ru-nltw1.wemakecode.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
+  xhttp-opts:
+    host: ru-nltw1.wemakecode.ru
+    mode: auto
+    path: /api/v2/nl-xhttp/
 - name: NN_speednode_0023
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 443
@@ -66,17 +113,32 @@ proxies:
   type: http
   udp: true
   username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: 🇵🇱 波兰 | POL
-  server: a7dc6bg.pl7.nodegate.club
+- name: 🇰🇷 韩国 | KOR
+  server: 3.36.73.23
   port: 443
   type: vless
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
-    public-key: e_DBXMJpVp1FfGFvggVtOIrwXmQQQ7s7Hitd5qAah1U
-    short-id: 2e09998233273745
-  servername: a7dc6bg.pl7.nodegate.club
-  client-fingerprint: firefox
+    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
+    short-id: e04a526b0b09c765
+  servername: momentivemate.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🇸🇬 新加坡 | SGP 2
+  server: 175.41.177.22
+  port: 443
+  type: vless
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
+    short-id: 819a87bf1651bf44
+  servername: mfkq.net
+  client-fingerprint: chrome
   network: tcp
   udp: true
 proxy-groups:
@@ -85,19 +147,27 @@ proxy-groups:
   proxies:
   - ermao.net | ♻️ 自动选择
   - DIRECT
-  - 🏳[www.v2nodes.com] ss-
-  - '🇸🇬 新加坡 | SGP #2'
-  - '🇸🇬 新加坡 | SGP #3'
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #7'
+  - 🇯🇵[www.v2nodes.com] ss-JP-1624...
+  - 🇷🇺[www.v2nodes.com] ss-RU-1163...
+  - '🇭🇰 香港 | HKG #4'
+  - '🇳🇱 荷兰 | NLD #1'
+  - '🇳🇱 荷兰 | NLD #6'
   - NN_speednode_0023
-  - 🇵🇱 波兰 | POL
+  - 🇰🇷 韩国 | KOR
+  - 🇸🇬 新加坡 | SGP 2
 - name: ermao.net | ♻️ 自动选择
   type: url-test
   proxies:
-  - 🏳[www.v2nodes.com] ss-
-  - '🇸🇬 新加坡 | SGP #2'
-  - '🇸🇬 新加坡 | SGP #3'
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #7'
+  - 🇯🇵[www.v2nodes.com] ss-JP-1624...
+  - 🇷🇺[www.v2nodes.com] ss-RU-1163...
+  - '🇭🇰 香港 | HKG #4'
+  - '🇳🇱 荷兰 | NLD #1'
+  - '🇳🇱 荷兰 | NLD #6'
   - NN_speednode_0023
-  - 🇵🇱 波兰 | POL
+  - 🇰🇷 韩国 | KOR
+  - 🇸🇬 新加坡 | SGP 2
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -107,41 +177,57 @@ proxy-groups:
   - ermao.net | 🚀 节点选择
   - ermao.net | ♻️ 自动选择
   - 🎯 全球直连
-  - 🏳[www.v2nodes.com] ss-
-  - '🇸🇬 新加坡 | SGP #2'
-  - '🇸🇬 新加坡 | SGP #3'
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #7'
+  - 🇯🇵[www.v2nodes.com] ss-JP-1624...
+  - 🇷🇺[www.v2nodes.com] ss-RU-1163...
+  - '🇭🇰 香港 | HKG #4'
+  - '🇳🇱 荷兰 | NLD #1'
+  - '🇳🇱 荷兰 | NLD #6'
   - NN_speednode_0023
-  - 🇵🇱 波兰 | POL
+  - 🇰🇷 韩国 | KOR
+  - 🇸🇬 新加坡 | SGP 2
 - name: 📲 电报信息
   type: select
   proxies:
   - ermao.net | 🚀 节点选择
   - 🎯 全球直连
-  - 🏳[www.v2nodes.com] ss-
-  - '🇸🇬 新加坡 | SGP #2'
-  - '🇸🇬 新加坡 | SGP #3'
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #7'
+  - 🇯🇵[www.v2nodes.com] ss-JP-1624...
+  - 🇷🇺[www.v2nodes.com] ss-RU-1163...
+  - '🇭🇰 香港 | HKG #4'
+  - '🇳🇱 荷兰 | NLD #1'
+  - '🇳🇱 荷兰 | NLD #6'
   - NN_speednode_0023
-  - 🇵🇱 波兰 | POL
+  - 🇰🇷 韩国 | KOR
+  - 🇸🇬 新加坡 | SGP 2
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
   - 🎯 全球直连
   - ermao.net | 🚀 节点选择
-  - 🏳[www.v2nodes.com] ss-
-  - '🇸🇬 新加坡 | SGP #2'
-  - '🇸🇬 新加坡 | SGP #3'
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #7'
+  - 🇯🇵[www.v2nodes.com] ss-JP-1624...
+  - 🇷🇺[www.v2nodes.com] ss-RU-1163...
+  - '🇭🇰 香港 | HKG #4'
+  - '🇳🇱 荷兰 | NLD #1'
+  - '🇳🇱 荷兰 | NLD #6'
   - NN_speednode_0023
-  - 🇵🇱 波兰 | POL
+  - 🇰🇷 韩国 | KOR
+  - 🇸🇬 新加坡 | SGP 2
 - name: 🍎 苹果服务
   type: select
   proxies:
   - ermao.net | 🚀 节点选择
   - 🎯 全球直连
-  - 🏳[www.v2nodes.com] ss-
-  - '🇸🇬 新加坡 | SGP #2'
-  - '🇸🇬 新加坡 | SGP #3'
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #7'
+  - 🇯🇵[www.v2nodes.com] ss-JP-1624...
+  - 🇷🇺[www.v2nodes.com] ss-RU-1163...
+  - '🇭🇰 香港 | HKG #4'
+  - '🇳🇱 荷兰 | NLD #1'
+  - '🇳🇱 荷兰 | NLD #6'
   - NN_speednode_0023
-  - 🇵🇱 波兰 | POL
+  - 🇰🇷 韩国 | KOR
+  - 🇸🇬 新加坡 | SGP 2
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -164,11 +250,15 @@ proxy-groups:
   - ermao.net | 🚀 节点选择
   - 🎯 全球直连
   - ermao.net | ♻️ 自动选择
-  - 🏳[www.v2nodes.com] ss-
-  - '🇸🇬 新加坡 | SGP #2'
-  - '🇸🇬 新加坡 | SGP #3'
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #7'
+  - 🇯🇵[www.v2nodes.com] ss-JP-1624...
+  - 🇷🇺[www.v2nodes.com] ss-RU-1163...
+  - '🇭🇰 香港 | HKG #4'
+  - '🇳🇱 荷兰 | NLD #1'
+  - '🇳🇱 荷兰 | NLD #6'
   - NN_speednode_0023
-  - 🇵🇱 波兰 | POL
+  - 🇰🇷 韩国 | KOR
+  - 🇸🇬 新加坡 | SGP 2
 rule-providers:
   LocalAreaNetwork:
     type: http
