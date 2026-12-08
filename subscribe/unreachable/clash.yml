@@ -38,35 +38,51 @@ dns:
   - https://1.1.1.1/dns-query
   - https://1.0.0.1/dns-query
 proxies:
-- name: 🇩🇪[www.v2nodes.com] vless-DE-6...
-  network: ws
-  port: 80
-  server: 57.129.41.216
-  tls: false
-  type: vless
-  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
-  ws-opts:
-    headers:
-      Host: ov-germany1.09vpn.com
-    path: /vless/
-- name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  network: ws
-  port: 14430
-  server: 5.178.109.174
-  tls: false
-  type: vless
-  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
-  ws-opts:
-    headers:
-      Host: 5.178.109.174
-    path: /vless
+- name: 🇫🇷[www.v2nodes.com] trojan-FR-...
+  password: 5GLNLmNZFM
+  port: 2083
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
+  type: trojan
+- name: 🇬🇧[www.v2nodes.com] trojan-GB-...
+  password: 5GLNLmNZFM
+  port: 2095
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
+  type: trojan
+- name: 🇦🇹 奥地利 | AUT
+  password: 604e63be-a4bc-45da-a6c0-d7910f304f2f
+  port: 5104
+  server: cc52sqo0e.zf-node.552213.xyz
+  skip-cert-verify: true
+  sni: at-ssl.552213.xyz
+  type: anytls
+  udp: true
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #3'
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  name: '🇩🇪 德国 | DEU #2'
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
   port: 443
-  server: 54.75.77.67
+  server: 89.127.3.124
   type: ss
   udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #7'
+  network: ws
+  port: 2083
+  server: 3x.peanutblog.de5.net
+  servername: 3x.peanutblog.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: a81f80c6-b66a-475d-b7c2-bf6b959e8b91
+  ws-opts:
+    headers:
+      Host: 3x.peanutblog.de5.net
+    path: /kjaiefjnamkc
 - name: NN_speednode_0023
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 443
@@ -75,86 +91,41 @@ proxies:
   type: http
   udp: true
   username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: 🇩🇪 德国 | DEU 3
-  server: 92.243.74.21
+- name: 🇳🇱 荷兰 | NLD 6
+  server: 201.34.142.108
   port: 443
   type: vless
-  uuid: b4887bab-f981-43d3-8d74-43390cc7bc10
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
   tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: dyFdd14ulopER6RRVVV-xZG1iC05eYiZXRim2jWv8Hw
-  servername: gm2.omgcloud.ru
-  client-fingerprint: edge
-  network: tcp
-  udp: true
-- name: 🇰🇷 韩国 | KOR
-  server: 3.36.78.57
-  port: 443
-  type: vless
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
-    short-id: e04a526b0b09c765
-  servername: meet-server.raydevelop.com
   client-fingerprint: chrome
-  network: tcp
+  network: xhttp
+  xhttp-opts:
+    path: /assets/nlrelay01/
+    mode: auto
   udp: true
-- name: 🇺🇸 美国 | USA 2
-  server: usa3.nfnpx.online
-  port: 443
-  type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-  servername: usa3.nfnpx.online
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇺🇸 美国 | USA 7
-  server: 192.220.0.57
-  port: 8080
-  type: vmess
-  uuid: 9f48d436-3c48-4553-d1d9-d87623948e23
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /
 proxy-groups:
 - name: ermao.net | 🚀 节点选择
   type: select
   proxies:
   - ermao.net | ♻️ 自动选择
   - DIRECT
-  - 🇩🇪[www.v2nodes.com] vless-DE-6...
-  - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  - '🇩🇪 德国 | DEU #3'
+  - 🇫🇷[www.v2nodes.com] trojan-FR-...
+  - 🇬🇧[www.v2nodes.com] trojan-GB-...
+  - 🇦🇹 奥地利 | AUT
+  - '🇩🇪 德国 | DEU #2'
+  - '🇺🇸 美国 | USA #7'
   - NN_speednode_0023
-  - 🇩🇪 德国 | DEU 3
-  - 🇰🇷 韩国 | KOR
-  - 🇺🇸 美国 | USA 2
-  - 🇺🇸 美国 | USA 7
+  - 🇳🇱 荷兰 | NLD 6
 - name: ermao.net | ♻️ 自动选择
   type: url-test
   proxies:
-  - 🇩🇪[www.v2nodes.com] vless-DE-6...
-  - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  - '🇩🇪 德国 | DEU #3'
+  - 🇫🇷[www.v2nodes.com] trojan-FR-...
+  - 🇬🇧[www.v2nodes.com] trojan-GB-...
+  - 🇦🇹 奥地利 | AUT
+  - '🇩🇪 德国 | DEU #2'
+  - '🇺🇸 美国 | USA #7'
   - NN_speednode_0023
-  - 🇩🇪 德国 | DEU 3
-  - 🇰🇷 韩国 | KOR
-  - 🇺🇸 美国 | USA 2
-  - 🇺🇸 美国 | USA 7
+  - 🇳🇱 荷兰 | NLD 6
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -164,53 +135,49 @@ proxy-groups:
   - ermao.net | 🚀 节点选择
   - ermao.net | ♻️ 自动选择
   - 🎯 全球直连
-  - 🇩🇪[www.v2nodes.com] vless-DE-6...
-  - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  - '🇩🇪 德国 | DEU #3'
+  - 🇫🇷[www.v2nodes.com] trojan-FR-...
+  - 🇬🇧[www.v2nodes.com] trojan-GB-...
+  - 🇦🇹 奥地利 | AUT
+  - '🇩🇪 德国 | DEU #2'
+  - '🇺🇸 美国 | USA #7'
   - NN_speednode_0023
-  - 🇩🇪 德国 | DEU 3
-  - 🇰🇷 韩国 | KOR
-  - 🇺🇸 美国 | USA 2
-  - 🇺🇸 美国 | USA 7
+  - 🇳🇱 荷兰 | NLD 6
 - name: 📲 电报信息
   type: select
   proxies:
   - ermao.net | 🚀 节点选择
   - 🎯 全球直连
-  - 🇩🇪[www.v2nodes.com] vless-DE-6...
-  - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  - '🇩🇪 德国 | DEU #3'
+  - 🇫🇷[www.v2nodes.com] trojan-FR-...
+  - 🇬🇧[www.v2nodes.com] trojan-GB-...
+  - 🇦🇹 奥地利 | AUT
+  - '🇩🇪 德国 | DEU #2'
+  - '🇺🇸 美国 | USA #7'
   - NN_speednode_0023
-  - 🇩🇪 德国 | DEU 3
-  - 🇰🇷 韩国 | KOR
-  - 🇺🇸 美国 | USA 2
-  - 🇺🇸 美国 | USA 7
+  - 🇳🇱 荷兰 | NLD 6
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
   - 🎯 全球直连
   - ermao.net | 🚀 节点选择
-  - 🇩🇪[www.v2nodes.com] vless-DE-6...
-  - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  - '🇩🇪 德国 | DEU #3'
+  - 🇫🇷[www.v2nodes.com] trojan-FR-...
+  - 🇬🇧[www.v2nodes.com] trojan-GB-...
+  - 🇦🇹 奥地利 | AUT
+  - '🇩🇪 德国 | DEU #2'
+  - '🇺🇸 美国 | USA #7'
   - NN_speednode_0023
-  - 🇩🇪 德国 | DEU 3
-  - 🇰🇷 韩国 | KOR
-  - 🇺🇸 美国 | USA 2
-  - 🇺🇸 美国 | USA 7
+  - 🇳🇱 荷兰 | NLD 6
 - name: 🍎 苹果服务
   type: select
   proxies:
   - ermao.net | 🚀 节点选择
   - 🎯 全球直连
-  - 🇩🇪[www.v2nodes.com] vless-DE-6...
-  - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  - '🇩🇪 德国 | DEU #3'
+  - 🇫🇷[www.v2nodes.com] trojan-FR-...
+  - 🇬🇧[www.v2nodes.com] trojan-GB-...
+  - 🇦🇹 奥地利 | AUT
+  - '🇩🇪 德国 | DEU #2'
+  - '🇺🇸 美国 | USA #7'
   - NN_speednode_0023
-  - 🇩🇪 德国 | DEU 3
-  - 🇰🇷 韩国 | KOR
-  - 🇺🇸 美国 | USA 2
-  - 🇺🇸 美国 | USA 7
+  - 🇳🇱 荷兰 | NLD 6
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -233,14 +200,13 @@ proxy-groups:
   - ermao.net | 🚀 节点选择
   - 🎯 全球直连
   - ermao.net | ♻️ 自动选择
-  - 🇩🇪[www.v2nodes.com] vless-DE-6...
-  - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  - '🇩🇪 德国 | DEU #3'
+  - 🇫🇷[www.v2nodes.com] trojan-FR-...
+  - 🇬🇧[www.v2nodes.com] trojan-GB-...
+  - 🇦🇹 奥地利 | AUT
+  - '🇩🇪 德国 | DEU #2'
+  - '🇺🇸 美国 | USA #7'
   - NN_speednode_0023
-  - 🇩🇪 德国 | DEU 3
-  - 🇰🇷 韩国 | KOR
-  - 🇺🇸 美国 | USA 2
-  - 🇺🇸 美国 | USA 7
+  - 🇳🇱 荷兰 | NLD 6
 rule-providers:
   LocalAreaNetwork:
     type: http
