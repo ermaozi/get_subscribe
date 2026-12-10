@@ -19,18 +19,6 @@ log-level: warning
 mixed-port: 7890
 mode: rule
 proxies:
-- name: '🇦🇪[www.v2nodes.com] vless-AE-1... #2'
-  network: ws
-  port: 22573
-  server: 84.235.244.108
-  servername: uae.unixzone.us
-  tls: false
-  type: vless
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  ws-opts:
-    headers:
-      Host: uae.unixzone.us
-    path: /
 - name: '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
   network: ws
   port: 14430
@@ -54,6 +42,24 @@ proxies:
     headers:
       Host: 138.124.70.41
     path: /vless
+- cipher: chacha20-ietf-poly1305
+  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  password: '12242'
+  port: 10099
+  server: 115.161.136.145
+  type: ss
+- name: 🇲🇾[www.v2nodes.com] trojan-MY-...
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 85.237.207.141
+  skip-cert-verify: true
+  sni: 44-ml-2.ccc4vortex.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+    path: /images
 - name: NN_speednode_0023
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 443
@@ -62,15 +68,6 @@ proxies:
   type: http
   udp: true
   username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: 🇩🇪 德国 | DEU 7
-  server: 91.98.97.161
-  port: 48544
-  type: vless
-  uuid: edc2eab1-0fd6-4d8c-948e-37a4348ee2e4
-  tls: false
-  encryption: mlkem768x25519plus.native.0rtt.xjO5lir0vybEg8T7UJ5rwJJygMeRcfDAqC9Pp3C0WCg
-  network: tcp
-  udp: true
 proxy-groups:
 - name: ermao.net | 🚀 选择代理
   proxies:
@@ -83,30 +80,30 @@ proxy-groups:
   name: ♻ 自动选择
   proxies:
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
+  - 🇲🇾[www.v2nodes.com] trojan-MY-...
+  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
-  - '🇦🇪[www.v2nodes.com] vless-AE-1... #2'
   - NN_speednode_0023
-  - 🇩🇪 德国 | DEU 7
   type: fallback
   url: https://www.google.com/
 - interval: 300
   name: ermao.net | 🔰 延迟最低
   proxies:
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
+  - 🇲🇾[www.v2nodes.com] trojan-MY-...
+  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
-  - '🇦🇪[www.v2nodes.com] vless-AE-1... #2'
   - NN_speednode_0023
-  - 🇩🇪 德国 | DEU 7
   tolerance: 20
   type: url-test
   url: https://www.google.com/
 - name: ✅ 手动选择
   proxies:
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
+  - 🇲🇾[www.v2nodes.com] trojan-MY-...
+  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
-  - '🇦🇪[www.v2nodes.com] vless-AE-1... #2'
   - NN_speednode_0023
-  - 🇩🇪 德国 | DEU 7
   type: select
 - name: 🌐 突破锁区
   proxies:
@@ -152,27 +149,27 @@ proxy-groups:
   type: select
 - name: 🇯🇵 日本
   proxies:
-  - '🇦🇪[www.v2nodes.com] vless-AE-1... #2'
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
+  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - NN_speednode_0023
-  - 🇩🇪 德国 | DEU 7
   type: select
 - name: 🇺🇸 美国
   proxies:
-  - '🇦🇪[www.v2nodes.com] vless-AE-1... #2'
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
+  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - NN_speednode_0023
-  - 🇩🇪 德国 | DEU 7
   type: select
 - name: 🇨🇳 台湾
   proxies:
-  - '🇦🇪[www.v2nodes.com] vless-AE-1... #2'
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
+  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - NN_speednode_0023
-  - 🇩🇪 德国 | DEU 7
   type: select
 - name: 🇨🇳 中国
   proxies:
@@ -180,67 +177,67 @@ proxy-groups:
   type: select
 - name: 🇭🇰 香港
   proxies:
-  - '🇦🇪[www.v2nodes.com] vless-AE-1... #2'
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
+  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - NN_speednode_0023
-  - 🇩🇪 德国 | DEU 7
   type: select
 - name: 🇨🇦 加拿大
   proxies:
-  - '🇦🇪[www.v2nodes.com] vless-AE-1... #2'
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
+  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - NN_speednode_0023
-  - 🇩🇪 德国 | DEU 7
   type: select
 - name: 🇫🇷 法国
   proxies:
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
-  - '🇦🇪[www.v2nodes.com] vless-AE-1... #2'
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
+  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - NN_speednode_0023
-  - 🇩🇪 德国 | DEU 7
   type: select
 - name: 🇸🇬 新加坡
   proxies:
-  - '🇦🇪[www.v2nodes.com] vless-AE-1... #2'
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
+  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - NN_speednode_0023
-  - 🇩🇪 德国 | DEU 7
   type: select
 - name: 🇬🇧 英国
   proxies:
-  - '🇦🇪[www.v2nodes.com] vless-AE-1... #2'
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
+  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - NN_speednode_0023
-  - 🇩🇪 德国 | DEU 7
   type: select
 - name: 🇰🇷 韩国
   proxies:
-  - '🇦🇪[www.v2nodes.com] vless-AE-1... #2'
+  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
+  - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - NN_speednode_0023
-  - 🇩🇪 德国 | DEU 7
   type: select
 - name: 🇷🇺 俄罗斯
   proxies:
-  - '🇦🇪[www.v2nodes.com] vless-AE-1... #2'
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
+  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - NN_speednode_0023
-  - 🇩🇪 德国 | DEU 7
   type: select
 - name: 🇩🇪 德国
   proxies:
-  - '🇦🇪[www.v2nodes.com] vless-AE-1... #2'
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
+  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - NN_speednode_0023
-  - 🇩🇪 德国 | DEU 7
   type: select
 rules:
 - IP-CIDR,60.190.139.164/32,⛔ 广告拦截
