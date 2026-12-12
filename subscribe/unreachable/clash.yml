@@ -20,10 +20,22 @@ mixed-port: 7890
 mode: rule
 proxies:
 - cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1624...
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  port: 443
+  server: 54.247.235.173
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
   name: '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   port: 443
   server: 54.75.87.213
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1624... #2'
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  port: 443
+  server: 34.245.102.218
   type: ss
 - cipher: 2022-blake3-chacha20-poly1305
   name: 🇩🇪[www.v2nodes.com] ss-DE-1591...
@@ -31,18 +43,15 @@ proxies:
   port: 443
   server: 15.237.186.144
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  password: '12242'
-  port: 10099
-  server: 115.161.136.145
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱[www.v2nodes.com] ss-NL-1451...
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.178
-  type: ss
+- name: 台湾1|@ripaojiedian
+  network: tcp
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  sni: zhilegelian444.bpca2026.top
+  type: trojan
+  udp: true
 - alpn:
   - h2
   client-fingerprint: firefox
@@ -86,20 +95,6 @@ proxies:
   type: http
   udp: true
   username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: 🇰🇷 韩国 | KOR
-  server: 43.203.250.2
-  port: 443
-  type: vless
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
-    short-id: e04a526b0b09c765
-  servername: count.naworld.kr
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
 proxy-groups:
 - name: ermao.net | 🚀 选择代理
   proxies:
@@ -111,43 +106,43 @@ proxy-groups:
 - interval: 300
   name: ♻ 自动选择
   proxies:
+  - 台湾1|@ripaojiedian
   - 🇨🇭 瑞士 | CHE
-  - 🇳🇱[www.v2nodes.com] ss-NL-1451...
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  - 🇩🇪[www.v2nodes.com] ss-DE-1624...
+  - '🇩🇪[www.v2nodes.com] ss-DE-1624... #2'
   - NN_speednode_0023
   - 🇩🇪[www.v2nodes.com] ss-DE-1591...
   - '🇩🇪 德国 | DEU #1'
   - '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
   - '🇨🇭 瑞士 | CHE #1'
-  - 🇰🇷 韩国 | KOR
   type: fallback
   url: https://www.google.com/
 - interval: 300
   name: ermao.net | 🔰 延迟最低
   proxies:
+  - 台湾1|@ripaojiedian
   - 🇨🇭 瑞士 | CHE
-  - 🇳🇱[www.v2nodes.com] ss-NL-1451...
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  - 🇩🇪[www.v2nodes.com] ss-DE-1624...
+  - '🇩🇪[www.v2nodes.com] ss-DE-1624... #2'
   - NN_speednode_0023
   - 🇩🇪[www.v2nodes.com] ss-DE-1591...
   - '🇩🇪 德国 | DEU #1'
   - '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
   - '🇨🇭 瑞士 | CHE #1'
-  - 🇰🇷 韩国 | KOR
   tolerance: 20
   type: url-test
   url: https://www.google.com/
 - name: ✅ 手动选择
   proxies:
+  - 台湾1|@ripaojiedian
   - 🇨🇭 瑞士 | CHE
-  - 🇳🇱[www.v2nodes.com] ss-NL-1451...
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  - 🇩🇪[www.v2nodes.com] ss-DE-1624...
+  - '🇩🇪[www.v2nodes.com] ss-DE-1624... #2'
   - NN_speednode_0023
   - 🇩🇪[www.v2nodes.com] ss-DE-1591...
   - '🇩🇪 德国 | DEU #1'
   - '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
   - '🇨🇭 瑞士 | CHE #1'
-  - 🇰🇷 韩国 | KOR
   type: select
 - name: 🌐 突破锁区
   proxies:
@@ -193,147 +188,147 @@ proxy-groups:
   type: select
 - name: 🇯🇵 日本
   proxies:
+  - 🇩🇪[www.v2nodes.com] ss-DE-1624...
   - '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
+  - '🇩🇪[www.v2nodes.com] ss-DE-1624... #2'
   - 🇩🇪[www.v2nodes.com] ss-DE-1591...
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  - 🇳🇱[www.v2nodes.com] ss-NL-1451...
+  - 台湾1|@ripaojiedian
   - 🇨🇭 瑞士 | CHE
   - '🇩🇪 德国 | DEU #1'
   - '🇨🇭 瑞士 | CHE #1'
   - NN_speednode_0023
-  - 🇰🇷 韩国 | KOR
   type: select
 - name: 🇺🇸 美国
   proxies:
+  - 🇩🇪[www.v2nodes.com] ss-DE-1624...
   - '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
+  - '🇩🇪[www.v2nodes.com] ss-DE-1624... #2'
   - 🇩🇪[www.v2nodes.com] ss-DE-1591...
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  - 🇳🇱[www.v2nodes.com] ss-NL-1451...
+  - 台湾1|@ripaojiedian
   - 🇨🇭 瑞士 | CHE
   - '🇩🇪 德国 | DEU #1'
   - '🇨🇭 瑞士 | CHE #1'
   - NN_speednode_0023
-  - 🇰🇷 韩国 | KOR
   type: select
 - name: 🇨🇳 台湾
   proxies:
+  - 台湾1|@ripaojiedian
+  - 🇩🇪[www.v2nodes.com] ss-DE-1624...
   - '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
+  - '🇩🇪[www.v2nodes.com] ss-DE-1624... #2'
   - 🇩🇪[www.v2nodes.com] ss-DE-1591...
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  - 🇳🇱[www.v2nodes.com] ss-NL-1451...
   - 🇨🇭 瑞士 | CHE
   - '🇩🇪 德国 | DEU #1'
   - '🇨🇭 瑞士 | CHE #1'
   - NN_speednode_0023
-  - 🇰🇷 韩国 | KOR
   type: select
 - name: 🇨🇳 中国
   proxies:
+  - 🇩🇪[www.v2nodes.com] ss-DE-1624...
   - '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
+  - '🇩🇪[www.v2nodes.com] ss-DE-1624... #2'
   - 🇩🇪[www.v2nodes.com] ss-DE-1591...
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  - 🇳🇱[www.v2nodes.com] ss-NL-1451...
+  - 台湾1|@ripaojiedian
   - 🇨🇭 瑞士 | CHE
   - '🇩🇪 德国 | DEU #1'
   - '🇨🇭 瑞士 | CHE #1'
   - NN_speednode_0023
-  - 🇰🇷 韩国 | KOR
   type: select
 - name: 🇭🇰 香港
   proxies:
+  - 🇩🇪[www.v2nodes.com] ss-DE-1624...
   - '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
+  - '🇩🇪[www.v2nodes.com] ss-DE-1624... #2'
   - 🇩🇪[www.v2nodes.com] ss-DE-1591...
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  - 🇳🇱[www.v2nodes.com] ss-NL-1451...
+  - 台湾1|@ripaojiedian
   - 🇨🇭 瑞士 | CHE
   - '🇩🇪 德国 | DEU #1'
   - '🇨🇭 瑞士 | CHE #1'
   - NN_speednode_0023
-  - 🇰🇷 韩国 | KOR
   type: select
 - name: 🇨🇦 加拿大
   proxies:
+  - 🇩🇪[www.v2nodes.com] ss-DE-1624...
   - '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
+  - '🇩🇪[www.v2nodes.com] ss-DE-1624... #2'
   - 🇩🇪[www.v2nodes.com] ss-DE-1591...
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  - 🇳🇱[www.v2nodes.com] ss-NL-1451...
+  - 台湾1|@ripaojiedian
   - 🇨🇭 瑞士 | CHE
   - '🇩🇪 德国 | DEU #1'
   - '🇨🇭 瑞士 | CHE #1'
   - NN_speednode_0023
-  - 🇰🇷 韩国 | KOR
   type: select
 - name: 🇫🇷 法国
   proxies:
+  - 🇩🇪[www.v2nodes.com] ss-DE-1624...
   - '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
+  - '🇩🇪[www.v2nodes.com] ss-DE-1624... #2'
   - 🇩🇪[www.v2nodes.com] ss-DE-1591...
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  - 🇳🇱[www.v2nodes.com] ss-NL-1451...
+  - 台湾1|@ripaojiedian
   - 🇨🇭 瑞士 | CHE
   - '🇩🇪 德国 | DEU #1'
   - '🇨🇭 瑞士 | CHE #1'
   - NN_speednode_0023
-  - 🇰🇷 韩国 | KOR
   type: select
 - name: 🇸🇬 新加坡
   proxies:
+  - 🇩🇪[www.v2nodes.com] ss-DE-1624...
   - '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
+  - '🇩🇪[www.v2nodes.com] ss-DE-1624... #2'
   - 🇩🇪[www.v2nodes.com] ss-DE-1591...
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  - 🇳🇱[www.v2nodes.com] ss-NL-1451...
+  - 台湾1|@ripaojiedian
   - 🇨🇭 瑞士 | CHE
   - '🇩🇪 德国 | DEU #1'
   - '🇨🇭 瑞士 | CHE #1'
   - NN_speednode_0023
-  - 🇰🇷 韩国 | KOR
   type: select
 - name: 🇬🇧 英国
   proxies:
+  - 🇩🇪[www.v2nodes.com] ss-DE-1624...
   - '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
+  - '🇩🇪[www.v2nodes.com] ss-DE-1624... #2'
   - 🇩🇪[www.v2nodes.com] ss-DE-1591...
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  - 🇳🇱[www.v2nodes.com] ss-NL-1451...
+  - 台湾1|@ripaojiedian
   - 🇨🇭 瑞士 | CHE
   - '🇩🇪 德国 | DEU #1'
   - '🇨🇭 瑞士 | CHE #1'
   - NN_speednode_0023
-  - 🇰🇷 韩国 | KOR
   type: select
 - name: 🇰🇷 韩国
   proxies:
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  - 🇩🇪[www.v2nodes.com] ss-DE-1624...
   - '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
+  - '🇩🇪[www.v2nodes.com] ss-DE-1624... #2'
   - 🇩🇪[www.v2nodes.com] ss-DE-1591...
-  - 🇳🇱[www.v2nodes.com] ss-NL-1451...
+  - 台湾1|@ripaojiedian
   - 🇨🇭 瑞士 | CHE
   - '🇩🇪 德国 | DEU #1'
   - '🇨🇭 瑞士 | CHE #1'
   - NN_speednode_0023
-  - 🇰🇷 韩国 | KOR
   type: select
 - name: 🇷🇺 俄罗斯
   proxies:
+  - 🇩🇪[www.v2nodes.com] ss-DE-1624...
   - '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
+  - '🇩🇪[www.v2nodes.com] ss-DE-1624... #2'
   - 🇩🇪[www.v2nodes.com] ss-DE-1591...
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  - 🇳🇱[www.v2nodes.com] ss-NL-1451...
+  - 台湾1|@ripaojiedian
   - 🇨🇭 瑞士 | CHE
   - '🇩🇪 德国 | DEU #1'
   - '🇨🇭 瑞士 | CHE #1'
   - NN_speednode_0023
-  - 🇰🇷 韩国 | KOR
   type: select
 - name: 🇩🇪 德国
   proxies:
+  - 🇩🇪[www.v2nodes.com] ss-DE-1624...
   - '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
+  - '🇩🇪[www.v2nodes.com] ss-DE-1624... #2'
   - 🇩🇪[www.v2nodes.com] ss-DE-1591...
   - '🇩🇪 德国 | DEU #1'
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  - 🇳🇱[www.v2nodes.com] ss-NL-1451...
+  - 台湾1|@ripaojiedian
   - 🇨🇭 瑞士 | CHE
   - '🇨🇭 瑞士 | CHE #1'
   - NN_speednode_0023
-  - 🇰🇷 韩国 | KOR
   type: select
 rules:
 - IP-CIDR,23.231.151.252/32,⛔ 广告拦截
